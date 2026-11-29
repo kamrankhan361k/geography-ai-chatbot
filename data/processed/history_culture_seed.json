@@ -1,0 +1,1071 @@
+{
+  "_note": "Phase 3 seed: history and culture. Dates are widely documented historical facts; approximate dates are marked with 'c.'. Extend per country - loader is repeatable.",
+  "sources": [
+    {
+      "name": "Wikipedia (verified against primary references)",
+      "url": "https://www.wikipedia.org/",
+      "tier": "reference dataset"
+    },
+    {
+      "name": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/",
+      "tier": "international organization"
+    },
+    {
+      "name": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/",
+      "tier": "reference dataset"
+    }
+  ],
+  "history": {
+    "Pakistan": {
+      "independence": {
+        "independence_year": 1947,
+        "independence_date": "1947-08-14",
+        "independence_from": "British India / United Kingdom",
+        "national_day": "Pakistan Day",
+        "national_day_date": "23 March",
+        "colonial_history": "Part of British India from 1858; territory includes the ancient Indus Valley Civilization and centuries of rule by Persian, Greek, Mauryan, Mughal and other empires.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Indus Valley Civilization",
+          "start_year": -2600,
+          "end_year": -1900,
+          "description": "One of the world's earliest urban civilizations, centered on Mohenjo-daro and Harappa."
+        },
+        {
+          "name": "British Raj",
+          "start_year": 1858,
+          "end_year": 1947,
+          "description": "British Crown rule over the Indian subcontinent."
+        },
+        {
+          "name": "Early independence era",
+          "start_year": 1947,
+          "end_year": null,
+          "description": "From partition and independence to the present Islamic Republic."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": -2500,
+          "year_label": "c. 2500 BCE",
+          "title": "Indus Valley Civilization flourishes",
+          "description": "Major urban centers such as Mohenjo-daro and Harappa develop in the Indus basin.",
+          "category": "cultural"
+        },
+        {
+          "sort_year": 1947,
+          "year_label": "14 August 1947",
+          "event_date": "1947-08-14",
+          "title": "Independence of Pakistan",
+          "description": "Pakistan gains independence from British rule amid partition of India.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1971,
+          "year_label": "1971",
+          "title": "Indo-Pakistani War of 1971",
+          "description": "War leads to the independence of East Pakistan as Bangladesh.",
+          "category": "war"
+        },
+        {
+          "sort_year": 1998,
+          "year_label": "28 May 1998",
+          "event_date": "1998-05-28",
+          "title": "Chagai nuclear tests",
+          "description": "Pakistan conducts nuclear tests in Balochistan, becoming a declared nuclear power.",
+          "category": "political"
+        }
+      ]
+    },
+    "Turkey": {
+      "independence": {
+        "independence_year": 1923,
+        "independence_date": "1923-10-29",
+        "independence_from": "Ottoman Empire / Allied occupation after World War I",
+        "national_day": "Republic Day",
+        "national_day_date": "29 October",
+        "colonial_history": "Successor state to the Ottoman Empire (1299-1922); the Turkish War of Independence (1919-1923) ended Allied occupation.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Ottoman Empire",
+          "start_year": 1299,
+          "end_year": 1922,
+          "description": "Major empire spanning southeast Europe, Western Asia and North Africa."
+        },
+        {
+          "name": "Republic era",
+          "start_year": 1923,
+          "end_year": null,
+          "description": "Secular republic founded by Mustafa Kemal Ataturk."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1453,
+          "year_label": "29 May 1453",
+          "event_date": "1453-05-29",
+          "title": "Fall of Constantinople",
+          "description": "Ottoman conquest of Constantinople ends the Byzantine Empire.",
+          "category": "war"
+        },
+        {
+          "sort_year": 1923,
+          "year_label": "29 October 1923",
+          "event_date": "1923-10-29",
+          "title": "Proclamation of the Republic",
+          "description": "Mustafa Kemal Ataturk proclaims the Republic of Turkey.",
+          "category": "political"
+        }
+      ]
+    },
+    "China": {
+      "independence": {
+        "independence_year": 1949,
+        "independence_date": "1949-10-01",
+        "independence_from": "Republic of China (civil war victory)",
+        "national_day": "National Day",
+        "national_day_date": "1 October",
+        "colonial_history": "Semi-colonial concessions ended in the 20th century; PRC founded after the Chinese Civil War.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Imperial China",
+          "start_year": -221,
+          "end_year": 1912,
+          "description": "From Qin unification through successive dynasties until the fall of the Qing."
+        },
+        {
+          "name": "Republic of China era",
+          "start_year": 1912,
+          "end_year": 1949,
+          "description": "Republican period after the 1911 revolution."
+        },
+        {
+          "name": "People's Republic era",
+          "start_year": 1949,
+          "end_year": null,
+          "description": "PRC founded in 1949; reform and opening from 1978."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": -221,
+          "year_label": "221 BCE",
+          "title": "Qin unification of China",
+          "description": "Qin Shi Huang unifies the warring states, creating the first centralized Chinese empire.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1911,
+          "year_label": "10 October 1911",
+          "title": "Xinhai Revolution",
+          "description": "Revolution ends over two thousand years of imperial rule.",
+          "category": "revolution"
+        },
+        {
+          "sort_year": 1949,
+          "year_label": "1 October 1949",
+          "event_date": "1949-10-01",
+          "title": "Founding of the People's Republic",
+          "description": "Mao Zedong proclaims the PRC in Beijing.",
+          "category": "political"
+        }
+      ]
+    },
+    "India": {
+      "independence": {
+        "independence_year": 1947,
+        "independence_date": "1947-08-15",
+        "independence_from": "United Kingdom",
+        "national_day": "Independence Day",
+        "national_day_date": "15 August",
+        "colonial_history": "British Crown rule (British Raj) from 1858 to 1947; earlier East India Company rule from 1757.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Indus Valley Civilization",
+          "start_year": -2600,
+          "end_year": -1900,
+          "description": "Early urban civilization centered on the Indus and Ghaggar-Hakra rivers."
+        },
+        {
+          "name": "British Raj",
+          "start_year": 1858,
+          "end_year": 1947,
+          "description": "Direct British Crown administration of the subcontinent."
+        },
+        {
+          "name": "Republic of India",
+          "start_year": 1950,
+          "end_year": null,
+          "description": "Sovereign democratic republic from 26 January 1950."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1857,
+          "year_label": "1857",
+          "title": "Indian Rebellion of 1857",
+          "description": "Major uprising against the East India Company; leads to direct Crown rule.",
+          "category": "revolution"
+        },
+        {
+          "sort_year": 1947,
+          "year_label": "15 August 1947",
+          "event_date": "1947-08-15",
+          "title": "Independence of India",
+          "description": "India gains independence; partition creates Pakistan.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1950,
+          "year_label": "26 January 1950",
+          "event_date": "1950-01-26",
+          "title": "Republic of India established",
+          "description": "The Constitution of India comes into effect.",
+          "category": "political"
+        }
+      ]
+    },
+    "Germany": {
+      "independence": {
+        "independence_year": 1871,
+        "independence_date": "1871-01-18",
+        "independence_from": "German unification (previously dozens of sovereign states)",
+        "national_day": "German Unity Day",
+        "national_day_date": "3 October",
+        "colonial_history": "No single colonial power; unified in 1871, divided after 1945, reunified in 1990.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "German Empire",
+          "start_year": 1871,
+          "end_year": 1918,
+          "description": "Unified German monarchy."
+        },
+        {
+          "name": "Division era",
+          "start_year": 1949,
+          "end_year": 1990,
+          "description": "FRG and GDR as separate states."
+        },
+        {
+          "name": "Reunified Germany",
+          "start_year": 1990,
+          "end_year": null,
+          "description": "Federal Republic after reunification."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1871,
+          "year_label": "18 January 1871",
+          "event_date": "1871-01-18",
+          "title": "German unification",
+          "description": "German Empire proclaimed at Versailles.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1949,
+          "year_label": "1949",
+          "title": "Division into FRG and GDR",
+          "description": "Two German states founded amid the early Cold War.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1990,
+          "year_label": "3 October 1990",
+          "event_date": "1990-10-03",
+          "title": "German reunification",
+          "description": "GDR accedes to the Federal Republic.",
+          "category": "political"
+        }
+      ]
+    },
+    "Japan": {
+      "independence": {
+        "independence_year": -660,
+        "independence_date": null,
+        "independence_from": "Traditional founding (Emperor Jimmu, legendary)",
+        "national_day": "National Foundation Day",
+        "national_day_date": "11 February",
+        "colonial_history": "Never colonized; modern state shaped by Meiji Restoration (1868) and post-1945 occupation.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024,
+        "notes": "years_since_independence is not meaningful for ancient foundation; independence_year retained for reference"
+      },
+      "periods": [
+        {
+          "name": "Tokugawa shogunate",
+          "start_year": 1603,
+          "end_year": 1868,
+          "description": "Feudal military government with sakoku isolation policy."
+        },
+        {
+          "name": "Meiji era",
+          "start_year": 1868,
+          "end_year": 1912,
+          "description": "Rapid modernization and centralization."
+        },
+        {
+          "name": "Post-war era",
+          "start_year": 1945,
+          "end_year": null,
+          "description": "Pacifist constitution of 1947; economic recovery and growth."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1603,
+          "year_label": "1603",
+          "title": "Tokugawa shogunate begins",
+          "description": "Ieyasu establishes the shogunate at Edo (Tokyo).",
+          "category": "political"
+        },
+        {
+          "sort_year": 1868,
+          "year_label": "1868",
+          "title": "Meiji Restoration",
+          "description": "Imperial rule restored; rapid modernization begins.",
+          "category": "revolution"
+        },
+        {
+          "sort_year": 1947,
+          "year_label": "3 May 1947",
+          "event_date": "1947-05-03",
+          "title": "Post-war Constitution enacted",
+          "description": "Current Japanese constitution comes into force.",
+          "category": "political"
+        }
+      ]
+    },
+    "Switzerland": {
+      "independence": {
+        "independence_year": 1291,
+        "independence_date": "1291-08-01",
+        "independence_from": "Holy Roman Empire",
+        "national_day": "Swiss National Day",
+        "national_day_date": "1 August",
+        "colonial_history": "Origins in the 1291 Federal Charter; independence recognized by the Peace of Westphalia (1648).",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Old Swiss Confederacy",
+          "start_year": 1291,
+          "end_year": 1798,
+          "description": "Growing alliance of cantons within the Holy Roman Empire."
+        },
+        {
+          "name": "Modern federal state",
+          "start_year": 1848,
+          "end_year": null,
+          "description": "Federal constitution of 1848; permanent neutrality."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1291,
+          "year_label": "1 August 1291",
+          "event_date": "1291-08-01",
+          "title": "Federal Charter",
+          "description": "Uri, Schwyz and Unterwalden form the eternal alliance.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1848,
+          "year_label": "1848",
+          "title": "Federal Constitution",
+          "description": "Modern federal state established after the Sonderbund war.",
+          "category": "political"
+        }
+      ]
+    },
+    "Brazil": {
+      "independence": {
+        "independence_year": 1822,
+        "independence_date": "1822-09-07",
+        "independence_from": "Portugal",
+        "national_day": "Independence Day",
+        "national_day_date": "7 September",
+        "colonial_history": "Portuguese colony from 1500 to 1822; empire until 1889, then republic.",
+        "source": "Encyclopaedia Britannica",
+        "reference_year": 2024
+      },
+      "periods": [
+        {
+          "name": "Colonial Brazil",
+          "start_year": 1500,
+          "end_year": 1822,
+          "description": "Portuguese colonial rule from Cabral's landing."
+        },
+        {
+          "name": "Empire of Brazil",
+          "start_year": 1822,
+          "end_year": 1889,
+          "description": "Independent monarchy."
+        },
+        {
+          "name": "Republic",
+          "start_year": 1889,
+          "end_year": null,
+          "description": "Federal republic."
+        }
+      ],
+      "events": [
+        {
+          "sort_year": 1500,
+          "year_label": "22 April 1500",
+          "event_date": "1500-04-22",
+          "title": "Cabral reaches Brazil",
+          "description": "Portuguese fleet under Pedro Alvares Cabral lands at Porto Seguro.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1822,
+          "year_label": "7 September 1822",
+          "event_date": "1822-09-07",
+          "title": "Independence proclaimed",
+          "description": "Dom Pedro I declares independence from Portugal.",
+          "category": "political"
+        },
+        {
+          "sort_year": 1888,
+          "year_label": "13 May 1888",
+          "event_date": "1888-05-13",
+          "title": "Abolition of slavery",
+          "description": "Lei Aurea abolishes slavery in Brazil.",
+          "category": "political"
+        }
+      ]
+    }
+  },
+  "culture": {
+    "Pakistan": {
+      "foods": [
+        {
+          "name": "Biryani",
+          "description": "Fragrant rice dish layered with spiced meat, a national favorite.",
+          "category": "national dish",
+          "region": "Sindh and nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Nihari",
+          "description": "Slow-cooked meat stew, traditionally eaten for breakfast.",
+          "category": "traditional",
+          "region": "Punjab",
+          "popularity": 4
+        },
+        {
+          "name": "Chapli Kebab",
+          "description": "Spiced minced-meat patty from Khyber Pakhtunkhwa.",
+          "category": "traditional",
+          "region": "Khyber Pakhtunkhwa",
+          "popularity": 4
+        },
+        {
+          "name": "Haleem",
+          "description": "Rich stew of wheat, barley, lentils and meat.",
+          "category": "traditional",
+          "region": "nationwide",
+          "popularity": 3
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Eid al-Fitr",
+          "festival_type": "religious",
+          "date_or_season": "Shawwal (Islamic calendar)",
+          "description": "Major Islamic festival ending Ramadan."
+        },
+        {
+          "name": "Eid al-Adha",
+          "festival_type": "religious",
+          "date_or_season": "Dhul Hijjah (Islamic calendar)",
+          "description": "Festival of sacrifice."
+        },
+        {
+          "name": "Pakistan Day",
+          "festival_type": "national",
+          "date_or_season": "23 March",
+          "description": "Commemorates the 1940 Lahore Resolution with parades."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Truck art",
+          "category": "symbol",
+          "description": "Elaborately decorated trucks and buses, a distinctive folk art form."
+        },
+        {
+          "name": "Mehndi ceremony",
+          "category": "custom",
+          "description": "Pre-wedding application of henna with music and celebration."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Mohenjo-daro",
+          "landmark_type": "historical",
+          "location": "Sindh",
+          "description": "Major city of the Indus Valley Civilization.",
+          "unesco": 1,
+          "year_built": "c. 2500 BCE"
+        },
+        {
+          "name": "Badshahi Mosque",
+          "landmark_type": "cultural",
+          "location": "Lahore",
+          "description": "Mughal-era mosque completed in 1673.",
+          "unesco": 0,
+          "year_built": "1673"
+        },
+        {
+          "name": "Lahore Fort",
+          "landmark_type": "historical",
+          "location": "Lahore",
+          "description": "Mughal fortress complex.",
+          "unesco": 1
+        }
+      ]
+    },
+    "Turkey": {
+      "foods": [
+        {
+          "name": "Kebab (Adana style)",
+          "description": "Spiced minced lamb grilled on skewers.",
+          "category": "national dish",
+          "region": "Adana",
+          "popularity": 5
+        },
+        {
+          "name": "Baklava",
+          "description": "Layered pastry with nuts and syrup.",
+          "category": "dessert",
+          "region": "Gaziantep",
+          "popularity": 5
+        },
+        {
+          "name": "Doner kebab",
+          "description": "Meat cooked on a vertical rotisserie.",
+          "category": "street food",
+          "region": "nationwide",
+          "popularity": 5
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Republic Day",
+          "festival_type": "national",
+          "date_or_season": "29 October",
+          "description": "Celebrates the 1923 proclamation of the republic."
+        },
+        {
+          "name": "Ramazan Bayrami (Eid al-Fitr)",
+          "festival_type": "religious",
+          "date_or_season": "Shawwal (Islamic calendar)",
+          "description": "Three-day celebration ending Ramadan."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Turkish coffee culture",
+          "category": "custom",
+          "description": "UNESCO-listed tradition of coffee preparation and fortune-telling from grounds."
+        },
+        {
+          "name": "Nazar (evil eye) symbol",
+          "category": "symbol",
+          "description": "Blue amulet believed to ward off the evil eye."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Hagia Sophia",
+          "landmark_type": "historical",
+          "location": "Istanbul",
+          "description": "Byzantine cathedral, later mosque and museum.",
+          "unesco": 1,
+          "year_built": "537 CE"
+        },
+        {
+          "name": "Cappadocia rock sites",
+          "landmark_type": "natural",
+          "location": "Central Anatolia",
+          "description": "Fairy chimneys and underground cities.",
+          "unesco": 1
+        },
+        {
+          "name": "Ephesus",
+          "landmark_type": "historical",
+          "location": "Izmir Province",
+          "description": "Ancient Greek and Roman city.",
+          "unesco": 1
+        }
+      ]
+    },
+    "China": {
+      "foods": [
+        {
+          "name": "Peking duck",
+          "description": "Roast duck with crispy skin, served with pancakes.",
+          "category": "national dish",
+          "region": "Beijing",
+          "popularity": 5
+        },
+        {
+          "name": "Jiaozi (dumplings)",
+          "description": "Filled dough pockets boiled, steamed or pan-fried.",
+          "category": "traditional",
+          "region": "north China",
+          "popularity": 5
+        },
+        {
+          "name": "Hotpot",
+          "description": "Communal simmering broth for cooking meats and vegetables.",
+          "category": "traditional",
+          "region": "Sichuan and Chongqing",
+          "popularity": 4
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Chinese New Year (Spring Festival)",
+          "festival_type": "cultural",
+          "date_or_season": "January-February (lunar calendar)",
+          "description": "Most important traditional festival; family reunions and fireworks."
+        },
+        {
+          "name": "Mid-Autumn Festival",
+          "festival_type": "cultural",
+          "date_or_season": "15th day of 8th lunar month",
+          "description": "Mooncakes and family gatherings."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Tea ceremony culture",
+          "category": "custom",
+          "description": "Gongfu tea preparation and hospitality rituals."
+        },
+        {
+          "name": "Calligraphy",
+          "category": "symbol",
+          "description": "Revered visual art of beautiful writing."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Great Wall of China",
+          "landmark_type": "historical",
+          "location": "northern China",
+          "description": "Ancient fortification system.",
+          "unesco": 1
+        },
+        {
+          "name": "Forbidden City",
+          "landmark_type": "historical",
+          "location": "Beijing",
+          "description": "Imperial palace complex of the Ming and Qing dynasties.",
+          "unesco": 1,
+          "year_built": "1420"
+        },
+        {
+          "name": "Terracotta Army",
+          "landmark_type": "historical",
+          "location": "Xi'an, Shaanxi",
+          "description": "Buried warriors of Qin Shi Huang.",
+          "unesco": 1,
+          "year_built": "c. 210 BCE"
+        }
+      ]
+    },
+    "India": {
+      "foods": [
+        {
+          "name": "Biryani",
+          "description": "Layered rice and meat dish with regional variants (Hyderabadi, Lucknowi).",
+          "category": "national dish",
+          "region": "Hyderabad and nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Dosa",
+          "description": "Fermented rice and lentil crepe, served with chutneys and sambar.",
+          "category": "traditional",
+          "region": "South India",
+          "popularity": 5
+        },
+        {
+          "name": "Samosa",
+          "description": "Fried pastry with spiced potato filling.",
+          "category": "street food",
+          "region": "nationwide",
+          "popularity": 5
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Diwali",
+          "festival_type": "religious",
+          "date_or_season": "October-November (lunar calendar)",
+          "description": "Festival of lights."
+        },
+        {
+          "name": "Holi",
+          "festival_type": "religious",
+          "date_or_season": "March (lunar calendar)",
+          "description": "Festival of colors."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Yoga",
+          "category": "custom",
+          "description": "Ancient physical and spiritual practice, UNESCO-listed intangible heritage."
+        },
+        {
+          "name": "Classical dance forms",
+          "category": "dance",
+          "description": "Bharatanatyam, Kathak, Odissi and other classical traditions."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Taj Mahal",
+          "landmark_type": "historical",
+          "location": "Agra, Uttar Pradesh",
+          "description": "Mughal marble mausoleum.",
+          "unesco": 1,
+          "year_built": "1632-1653"
+        },
+        {
+          "name": "Red Fort",
+          "landmark_type": "historical",
+          "location": "Delhi",
+          "description": "Mughal imperial residence; Independence Day address site.",
+          "unesco": 1,
+          "year_built": "1648"
+        }
+      ]
+    },
+    "Germany": {
+      "foods": [
+        {
+          "name": "Bratwurst",
+          "description": "Grilled sausage, regional varieties across Germany.",
+          "category": "traditional",
+          "region": "nationwide (Nuremberg, Thuringia famous)",
+          "popularity": 4
+        },
+        {
+          "name": "Pretzel (Brezel)",
+          "description": "Baked dough knot with salt, traditional in Bavaria.",
+          "category": "traditional",
+          "region": "Bavaria",
+          "popularity": 4
+        },
+        {
+          "name": "Black Forest cake (Schwarzwalder Kirschtorte)",
+          "description": "Chocolate sponge with cherries and cream.",
+          "category": "dessert",
+          "region": "Black Forest",
+          "popularity": 4
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Oktoberfest",
+          "festival_type": "cultural",
+          "date_or_season": "late September - early October",
+          "description": "World's largest Volksfest in Munich."
+        },
+        {
+          "name": "German Unity Day",
+          "festival_type": "national",
+          "date_or_season": "3 October",
+          "description": "Commemorates reunification in 1990."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Christmas markets (Weihnachtsmarkte)",
+          "category": "custom",
+          "description": "Seasonal markets with mulled wine and crafts."
+        },
+        {
+          "name": "Beer garden culture",
+          "category": "custom",
+          "description": "Communal outdoor beer-drinking tradition originating in Bavaria."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Brandenburg Gate",
+          "landmark_type": "historical",
+          "location": "Berlin",
+          "description": "Neoclassical symbol of German unity.",
+          "unesco": 0,
+          "year_built": "1791"
+        },
+        {
+          "name": "Cologne Cathedral",
+          "landmark_type": "historical",
+          "location": "Cologne",
+          "description": "Gothic cathedral, centuries-long construction.",
+          "unesco": 1,
+          "year_built": "1248-1880"
+        },
+        {
+          "name": "Neuschwanstein Castle",
+          "landmark_type": "historical",
+          "location": "Bavaria",
+          "description": "Romantic 19th-century palace.",
+          "unesco": 0,
+          "year_built": "1886"
+        }
+      ]
+    },
+    "Japan": {
+      "foods": [
+        {
+          "name": "Sushi",
+          "description": "Vinegared rice with fish or seafood.",
+          "category": "national dish",
+          "region": "nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Ramen",
+          "description": "Wheat noodle soup with regional styles (Sapporo, Hakata).",
+          "category": "traditional",
+          "region": "nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Tempura",
+          "description": "Lightly battered and deep-fried seafood and vegetables.",
+          "category": "traditional",
+          "region": "nationwide",
+          "popularity": 4
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Hanami (cherry blossom viewing)",
+          "festival_type": "cultural",
+          "date_or_season": "March-May",
+          "description": "Picnicking under blooming sakura trees."
+        },
+        {
+          "name": "Gion Matsuri",
+          "festival_type": "cultural",
+          "date_or_season": "July (Kyoto)",
+          "description": "One of Japan's oldest and largest festivals."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Tea ceremony (sado)",
+          "category": "custom",
+          "description": "Ritualized preparation and presentation of matcha."
+        },
+        {
+          "name": "Onsen bathing etiquette",
+          "category": "custom",
+          "description": "Traditional hot-spring bathing customs."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Mount Fuji",
+          "landmark_type": "natural",
+          "location": "Honshu",
+          "description": "Sacred volcanic peak and national symbol.",
+          "unesco": 1
+        },
+        {
+          "name": "Himeji Castle",
+          "landmark_type": "historical",
+          "location": "Hyogo",
+          "description": "Best-preserved feudal castle in Japan.",
+          "unesco": 1,
+          "year_built": "1609"
+        },
+        {
+          "name": "Itsukushima Shrine",
+          "landmark_type": "historical",
+          "location": "Miyajima, Hiroshima",
+          "description": "Shrine with famous floating torii gate.",
+          "unesco": 1
+        }
+      ]
+    },
+    "Switzerland": {
+      "foods": [
+        {
+          "name": "Fondue",
+          "description": "Melted cheese dish eaten communally with bread.",
+          "category": "national dish",
+          "region": "nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Raclette",
+          "description": "Melted cheese scraped over potatoes and pickles.",
+          "category": "traditional",
+          "region": "Valais",
+          "popularity": 4
+        },
+        {
+          "name": "Swiss chocolate",
+          "description": "Milk chocolate of global renown (Lindt, Toblerone origins).",
+          "category": "dessert",
+          "region": "nationwide",
+          "popularity": 5
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Swiss National Day",
+          "festival_type": "national",
+          "date_or_season": "1 August",
+          "description": "Commemorates the 1291 Federal Charter."
+        },
+        {
+          "name": "Basel Fasnacht",
+          "festival_type": "cultural",
+          "date_or_season": "February-March (carnival)",
+          "description": "Largest carnival in Switzerland, UNESCO-listed."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Swiss watchmaking",
+          "category": "symbol",
+          "description": "Precision watch craft, UNESCO-listed intangible heritage."
+        },
+        {
+          "name": "Alpabzug (cattle descent)",
+          "category": "custom",
+          "description": "Autumn festival when decorated cattle return from alpine pastures."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Matterhorn",
+          "landmark_type": "natural",
+          "location": "Valais",
+          "description": "Iconic pyramidal peak.",
+          "unesco": 0
+        },
+        {
+          "name": "Chateau de Chillon",
+          "landmark_type": "historical",
+          "location": "Lake Geneva, Vaud",
+          "description": "Medieval island castle.",
+          "unesco": 0
+        },
+        {
+          "name": "Old City of Bern",
+          "landmark_type": "historical",
+          "location": "Bern",
+          "description": "Medieval old town.",
+          "unesco": 1
+        }
+      ]
+    },
+    "Brazil": {
+      "foods": [
+        {
+          "name": "Feijoada",
+          "description": "Black bean stew with pork, considered the national dish.",
+          "category": "national dish",
+          "region": "nationwide",
+          "popularity": 5
+        },
+        {
+          "name": "Churrasco",
+          "description": "Barbecue tradition of grilled meats (churrascarias).",
+          "category": "traditional",
+          "region": "Rio Grande do Sul",
+          "popularity": 5
+        },
+        {
+          "name": "Brigadeiro",
+          "description": "Chocolate truffle confection, standard at celebrations.",
+          "category": "dessert",
+          "region": "nationwide",
+          "popularity": 4
+        }
+      ],
+      "festivals": [
+        {
+          "name": "Carnival (Carnaval)",
+          "festival_type": "cultural",
+          "date_or_season": "February-March (before Lent)",
+          "description": "Massive street parades; Rio and Salvador most famous."
+        },
+        {
+          "name": "Independence Day",
+          "festival_type": "national",
+          "date_or_season": "7 September",
+          "description": "Military parades and civic celebrations."
+        }
+      ],
+      "traditions": [
+        {
+          "name": "Samba and bossa nova",
+          "category": "music",
+          "description": "UNESCO-listed samba culture and globally influential music."
+        },
+        {
+          "name": "Capoeira",
+          "category": "dance",
+          "description": "Afro-Brazilian martial art form, UNESCO-listed."
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Christ the Redeemer",
+          "landmark_type": "cultural",
+          "location": "Rio de Janeiro",
+          "description": "Art Deco statue atop Corcovado mountain.",
+          "unesco": 1,
+          "year_built": "1931"
+        },
+        {
+          "name": "Iguacu Falls",
+          "landmark_type": "natural",
+          "location": "Parana",
+          "description": "Vast waterfall system on the Argentina border.",
+          "unesco": 1
+        },
+        {
+          "name": "Amazon Theatre",
+          "landmark_type": "historical",
+          "location": "Manaus",
+          "description": "Renaissance Revival opera house from the rubber boom.",
+          "unesco": 0,
+          "year_built": "1896"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1825 @@
+{
+  "_note": "Phase 4 seed: economy and infrastructure. GDP figures are widely cited IMF/World Bank estimates for the stated year and marked approximate. Exchange rates are mid-2024 approximations - ALWAYS shown with exchange_rate_date. Network lengths are approximate. Extend and re-verify via ingestion scripts.",
+  "sources": [
+    {
+      "name": "IMF World Economic Outlook",
+      "url": "https://www.imf.org/en/Publications/WEO",
+      "tier": "international organization"
+    },
+    {
+      "name": "World Bank Open Data",
+      "url": "https://data.worldbank.org/",
+      "tier": "international organization"
+    },
+    {
+      "name": "Central bank websites (national)",
+      "url": null,
+      "tier": "government"
+    },
+    {
+      "name": "DataReportal Digital Reports",
+      "url": "https://datareportal.com/",
+      "tier": "research organization"
+    }
+  ],
+  "countries": {
+    "Pakistan": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 338200000000.0,
+        "gdp_per_capita_usd": 1461,
+        "gdp_ppp_usd": 1340000000000.0,
+        "gdp_ppp_per_capita": 5582,
+        "gdp_growth_pct": -0.2,
+        "inflation_pct": 29.2,
+        "unemployment_pct": 6.4,
+        "services_pct": 53.0,
+        "industry_pct": 19.0,
+        "agriculture_pct": 24.0,
+        "main_industries": [
+          "textiles",
+          "cement",
+          "food processing",
+          "fertilizer",
+          "sports goods"
+        ],
+        "natural_resources": [
+          "natural gas",
+          "coal",
+          "copper",
+          "salt",
+          "limestone"
+        ],
+        "source": "IMF World Economic Outlook",
+        "notes": "IMF 2023 estimates, approximate; growth figure for fiscal year 2023"
+      },
+      "currency": {
+        "name": "Pakistani Rupee",
+        "code": "PKR",
+        "symbol": "Rs",
+        "central_bank": "State Bank of Pakistan",
+        "exchange_rate": 278.0,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Introduced 1948, replacing the Indian rupee.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate; rates fluctuate daily"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Textiles and clothing",
+            "category": "manufactured",
+            "share_pct": 55.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Rice",
+            "category": "agriculture",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Cotton",
+            "category": "agriculture",
+            "share_pct": 5.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Petroleum and petroleum products",
+            "category": "energy",
+            "share_pct": 25.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Machinery and electrical goods",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Palm oil and food items",
+            "category": "food",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 18.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "China",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "UAE",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 28.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "UAE",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Saudi Arabia",
+            "share_pct": 5.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Jinnah International Airport",
+            "iata": "KHI",
+            "icao": "OPKC",
+            "city": "Karachi",
+            "is_international": 1
+          },
+          {
+            "name": "Islamabad International Airport",
+            "iata": "ISB",
+            "icao": "OPIS",
+            "city": "Islamabad",
+            "is_international": 1
+          },
+          {
+            "name": "Allama Iqbal International Airport",
+            "iata": "LHE",
+            "icao": "OPLA",
+            "city": "Lahore",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 7791,
+          "high_speed_km": 0,
+          "main_systems": [
+            "Pakistan Railways"
+          ],
+          "metro_systems": [
+            "Lahore Orange Line"
+          ],
+          "note": "approximate network length",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 264401,
+          "expressways_km": 280,
+          "highways_note": "National Highway network operated by NHA",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Karachi",
+            "city": "Karachi",
+            "port_type": "seaport",
+            "importance": "Largest and busiest seaport of Pakistan"
+          },
+          {
+            "name": "Port Qasim",
+            "city": "Karachi",
+            "port_type": "seaport",
+            "importance": "Major industrial and container port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "Quaid-i-Azam University",
+          "city": "Islamabad",
+          "public_private": "public",
+          "founded": 1967,
+          "is_major": 1
+        },
+        {
+          "name": "National University of Sciences and Technology (NUST)",
+          "city": "Islamabad",
+          "public_private": "public",
+          "founded": 1991,
+          "is_major": 1
+        },
+        {
+          "name": "Lahore University of Management Sciences (LUMS)",
+          "city": "Lahore",
+          "public_private": "private",
+          "founded": 1984,
+          "is_major": 1
+        },
+        {
+          "name": "University of the Punjab",
+          "city": "Lahore",
+          "public_private": "public",
+          "founded": 1882,
+          "is_major": 1,
+          "note": "one of the oldest universities in South Asia"
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 36.7,
+        "mobile_penetration_pct": 79.0,
+        "internet_users": 87000000.0,
+        "mobile_subscriptions": 194000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate; penetration counts individuals using the internet"
+      }
+    },
+    "Turkey": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 1108000000000.0,
+        "gdp_per_capita_usd": 13106,
+        "gdp_ppp_usd": 3320000000000.0,
+        "gdp_ppp_per_capita": 39225,
+        "gdp_growth_pct": 4.5,
+        "inflation_pct": 53.9,
+        "unemployment_pct": 9.4,
+        "services_pct": 55.0,
+        "industry_pct": 32.0,
+        "agriculture_pct": 6.0,
+        "main_industries": [
+          "automotive",
+          "textiles",
+          "machinery",
+          "electronics",
+          "construction"
+        ],
+        "natural_resources": [
+          "boron",
+          "chromite",
+          "lignite",
+          "marble"
+        ],
+        "source": "IMF World Economic Outlook",
+        "notes": "IMF 2023 estimates, approximate; high inflation in lira terms"
+      },
+      "currency": {
+        "name": "Turkish Lira",
+        "code": "TRY",
+        "symbol": "₺",
+        "central_bank": "Central Bank of the Republic of Turkey (TCMB)",
+        "exchange_rate": 32.5,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "New lira introduced 2005 after redenomination (1,000,000 old lira = 1 new lira).",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate; significant depreciation in recent years"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Vehicles and automotive parts",
+            "category": "manufactured",
+            "share_pct": 13.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Machinery and boilers",
+            "category": "manufactured",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Textiles and clothing",
+            "category": "manufactured",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Crude oil and natural gas",
+            "category": "energy",
+            "share_pct": 20.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Machinery and electrical equipment",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Iron and steel",
+            "category": "raw material",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "Germany",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 7.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "United Kingdom",
+            "share_pct": 6.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Russia",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Germany",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Istanbul Airport",
+            "iata": "IST",
+            "icao": "LTFM",
+            "city": "Istanbul",
+            "is_international": 1,
+            "note": "one of the busiest airports in Europe"
+          },
+          {
+            "name": "Sabiha Gokcen International Airport",
+            "iata": "SAW",
+            "icao": "LTFJ",
+            "city": "Istanbul",
+            "is_international": 1
+          },
+          {
+            "name": "Esenboga International Airport",
+            "iata": "ESB",
+            "icao": "LTAC",
+            "city": "Ankara",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 12710,
+          "high_speed_km": 1300,
+          "main_systems": [
+            "TCDD Taşımacılık",
+            "YHT high-speed network"
+          ],
+          "metro_systems": [
+            "Istanbul Metro",
+            "Ankara Metro",
+            "Izmir Metro",
+            "Bursa Metro"
+          ],
+          "note": "approximate network length",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 68000,
+          "expressways_km": 3600,
+          "highways_note": "Otoyol network of controlled-access expressways",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Ambarli",
+            "city": "Istanbul",
+            "port_type": "container",
+            "importance": "Largest container port of Turkey"
+          },
+          {
+            "name": "Mersin International Port",
+            "city": "Mersin",
+            "port_type": "seaport",
+            "importance": "Major Mediterranean gateway"
+          },
+          {
+            "name": "Port of Izmir (Alsancak)",
+            "city": "Izmir",
+            "port_type": "seaport",
+            "importance": "Major Aegean port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "Bogazici University",
+          "city": "Istanbul",
+          "public_private": "public",
+          "founded": 1863,
+          "is_major": 1,
+          "note": "founded as Robert College; public university since 1971"
+        },
+        {
+          "name": "Middle East Technical University (METU)",
+          "city": "Ankara",
+          "public_private": "public",
+          "founded": 1956,
+          "is_major": 1
+        },
+        {
+          "name": "Istanbul University",
+          "city": "Istanbul",
+          "public_private": "public",
+          "founded": 1453,
+          "is_major": 1,
+          "note": "roots to Ottoman medrese founded 1453"
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 83.4,
+        "mobile_penetration_pct": 95.0,
+        "internet_users": 71000000.0,
+        "mobile_subscriptions": 88000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate"
+      }
+    },
+    "China": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 17790000000000.0,
+        "gdp_per_capita_usd": 12614,
+        "gdp_ppp_usd": 32900000000000.0,
+        "gdp_ppp_per_capita": 23309,
+        "gdp_growth_pct": 5.2,
+        "inflation_pct": 0.2,
+        "unemployment_pct": 5.2,
+        "services_pct": 55.3,
+        "industry_pct": 38.3,
+        "agriculture_pct": 7.1,
+        "main_industries": [
+          "electronics",
+          "machinery",
+          "steel",
+          "automotive",
+          "textiles",
+          "shipbuilding"
+        ],
+        "natural_resources": [
+          "rare earths",
+          "coal",
+          "iron ore",
+          "tungsten",
+          "natural gas"
+        ],
+        "source": "World Bank Open Data",
+        "notes": "2023 national statistics, approximate; urban surveyed unemployment"
+      },
+      "currency": {
+        "name": "Renminbi (Yuan)",
+        "code": "CNY",
+        "symbol": "¥",
+        "central_bank": "People's Bank of China",
+        "exchange_rate": 7.25,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Renminbi introduced 1948; managed float against a basket of currencies.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate onshore rate"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Electrical machinery and electronics",
+            "category": "manufactured",
+            "share_pct": 27.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Machinery and mechanical appliances",
+            "category": "manufactured",
+            "share_pct": 17.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Furniture, toys and manufactured goods",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Integrated circuits and semiconductors",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Crude oil",
+            "category": "energy",
+            "share_pct": 13.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Iron ore",
+            "category": "raw material",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Hong Kong",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Japan",
+            "share_pct": 5.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Taiwan",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "South Korea",
+            "share_pct": 7.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Japan",
+            "share_pct": 6.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Beijing Capital International Airport",
+            "iata": "PEK",
+            "icao": "ZBAA",
+            "city": "Beijing",
+            "is_international": 1
+          },
+          {
+            "name": "Shanghai Pudong International Airport",
+            "iata": "PVG",
+            "icao": "ZSPD",
+            "city": "Shanghai",
+            "is_international": 1
+          },
+          {
+            "name": "Guangzhou Baiyun International Airport",
+            "iata": "CAN",
+            "icao": "ZGGG",
+            "city": "Guangzhou",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 159000,
+          "high_speed_km": 45000,
+          "main_systems": [
+            "China Railway",
+            "CR high-speed network (world's largest)"
+          ],
+          "metro_systems": [
+            "Shanghai Metro",
+            "Beijing Subway",
+            "Guangzhou Metro"
+          ],
+          "note": "approximate; HSR figure 2023",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 5350000,
+          "expressways_km": 184000,
+          "highways_note": "National expressway network, world's longest",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Shanghai",
+            "city": "Shanghai",
+            "port_type": "container",
+            "importance": "World's busiest container port"
+          },
+          {
+            "name": "Ningbo-Zhoushan Port",
+            "city": "Ningbo",
+            "port_type": "seaport",
+            "importance": "World's busiest port by cargo tonnage"
+          },
+          {
+            "name": "Port of Shenzhen",
+            "city": "Shenzhen",
+            "port_type": "container",
+            "importance": "Among the world's top container ports"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "Tsinghua University",
+          "city": "Beijing",
+          "public_private": "public",
+          "founded": 1911,
+          "is_major": 1
+        },
+        {
+          "name": "Peking University",
+          "city": "Beijing",
+          "public_private": "public",
+          "founded": 1898,
+          "is_major": 1
+        },
+        {
+          "name": "Fudan University",
+          "city": "Shanghai",
+          "public_private": "public",
+          "founded": 1905,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 76.4,
+        "mobile_penetration_pct": 103.0,
+        "internet_users": 1092000000.0,
+        "mobile_subscriptions": 1720000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate; mobile penetration counts subscriptions"
+      }
+    },
+    "India": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 3550000000000.0,
+        "gdp_per_capita_usd": 2485,
+        "gdp_ppp_usd": 13100000000000.0,
+        "gdp_ppp_per_capita": 9183,
+        "gdp_growth_pct": 7.8,
+        "inflation_pct": 5.4,
+        "unemployment_pct": 8.0,
+        "services_pct": 48.6,
+        "industry_pct": 28.3,
+        "agriculture_pct": 18.3,
+        "main_industries": [
+          "software services",
+          "pharmaceuticals",
+          "textiles",
+          "automotive",
+          "refined petroleum"
+        ],
+        "natural_resources": [
+          "coal",
+          "iron ore",
+          "bauxite",
+          "rare earths",
+          "natural gas"
+        ],
+        "source": "World Bank Open Data",
+        "notes": "2023 estimates, approximate; growth figure for fiscal year 2023-24"
+      },
+      "currency": {
+        "name": "Indian Rupee",
+        "code": "INR",
+        "symbol": "₹",
+        "central_bank": "Reserve Bank of India",
+        "exchange_rate": 83.5,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Rupee decimalized 1957; symbol ₹ adopted 2010.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Refined petroleum products",
+            "category": "energy",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Pharmaceuticals",
+            "category": "manufactured",
+            "share_pct": 7.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Gems and jewellery",
+            "category": "manufactured",
+            "share_pct": 7.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Crude oil",
+            "category": "energy",
+            "share_pct": 22.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Electronics and electrical machinery",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Gold",
+            "category": "raw material",
+            "share_pct": 7.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 18.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "UAE",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Netherlands",
+            "share_pct": 4.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Russia",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "United States",
+            "share_pct": 7.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Indira Gandhi International Airport",
+            "iata": "DEL",
+            "icao": "VIDP",
+            "city": "New Delhi",
+            "is_international": 1
+          },
+          {
+            "name": "Chhatrapati Shivaji Maharaj International Airport",
+            "iata": "BOM",
+            "icao": "VABB",
+            "city": "Mumbai",
+            "is_international": 1
+          },
+          {
+            "name": "Kempegowda International Airport",
+            "iata": "BLR",
+            "icao": "VOBL",
+            "city": "Bengaluru",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 68000,
+          "high_speed_km": 0,
+          "main_systems": [
+            "Indian Railways (one of the world's largest networks)"
+          ],
+          "metro_systems": [
+            "Delhi Metro",
+            "Mumbai Metro",
+            "Bengaluru Namma Metro",
+            "Kolkata Metro"
+          ],
+          "note": "approximate network length",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 6372000,
+          "expressways_km": 5000,
+          "highways_note": "National Highways ~146,000 km; Golden Quadrilateral backbone",
+          "note": "approximate total network incl. rural roads",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Jawaharlal Nehru Port (Nhava Sheva)",
+            "city": "Navi Mumbai",
+            "port_type": "container",
+            "importance": "India's busiest container port"
+          },
+          {
+            "name": "Mumbai Port",
+            "city": "Mumbai",
+            "port_type": "seaport",
+            "importance": "Historic principal western gateway"
+          },
+          {
+            "name": "Chennai Port",
+            "city": "Chennai",
+            "port_type": "seaport",
+            "importance": "Major east coast container and general cargo port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "Indian Institute of Science (IISc)",
+          "city": "Bangalore",
+          "public_private": "public",
+          "founded": 1909,
+          "is_major": 1
+        },
+        {
+          "name": "Indian Institute of Technology Bombay",
+          "city": "Mumbai",
+          "public_private": "public",
+          "founded": 1958,
+          "is_major": 1
+        },
+        {
+          "name": "University of Delhi",
+          "city": "New Delhi",
+          "public_private": "public",
+          "founded": 1922,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 52.4,
+        "mobile_penetration_pct": 83.0,
+        "internet_users": 759000000.0,
+        "mobile_subscriptions": 1160000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate"
+      }
+    },
+    "Germany": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 4456000000000.0,
+        "gdp_per_capita_usd": 52824,
+        "gdp_ppp_usd": 5690000000000.0,
+        "gdp_ppp_per_capita": 67445,
+        "gdp_growth_pct": -0.3,
+        "inflation_pct": 5.9,
+        "unemployment_pct": 3.1,
+        "services_pct": 63.0,
+        "industry_pct": 31.0,
+        "agriculture_pct": 1.0,
+        "main_industries": [
+          "automotive",
+          "machinery",
+          "chemicals",
+          "pharmaceuticals",
+          "electrical equipment"
+        ],
+        "natural_resources": [
+          "lignite",
+          "potash",
+          "natural gas",
+          "salt"
+        ],
+        "source": "World Bank Open Data",
+        "notes": "2023 figures, approximate"
+      },
+      "currency": {
+        "name": "Euro",
+        "code": "EUR",
+        "symbol": "€",
+        "central_bank": "European Central Bank",
+        "exchange_rate": 0.92,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Euro replaced the Deutsche Mark in 2002.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate; euro area member"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Vehicles and parts",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Machinery",
+            "category": "manufactured",
+            "share_pct": 14.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Chemicals and pharmaceuticals",
+            "category": "manufactured",
+            "share_pct": 13.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Energy (oil, gas, electricity)",
+            "category": "energy",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Electrical machinery and electronics",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Vehicles and parts",
+            "category": "manufactured",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "France",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Netherlands",
+            "share_pct": 6.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Netherlands",
+            "share_pct": 8.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "United States",
+            "share_pct": 7.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Frankfurt Airport",
+            "iata": "FRA",
+            "icao": "EDDF",
+            "city": "Frankfurt",
+            "is_international": 1,
+            "note": "busiest cargo airport in Europe"
+          },
+          {
+            "name": "Munich Airport",
+            "iata": "MUC",
+            "icao": "EDDM",
+            "city": "Munich",
+            "is_international": 1
+          },
+          {
+            "name": "Berlin Brandenburg Airport",
+            "iata": "BER",
+            "icao": "EDDB",
+            "city": "Berlin",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 33000,
+          "high_speed_km": 1600,
+          "main_systems": [
+            "Deutsche Bahn (DB)"
+          ],
+          "metro_systems": [
+            "Berlin U-Bahn",
+            "Munich U-Bahn",
+            "Hamburg U-Bahn"
+          ],
+          "note": "approximate network length",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 625000,
+          "expressways_km": 13000,
+          "highways_note": "Autobahn network, famous for no general speed limit sections",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Hamburg",
+            "city": "Hamburg",
+            "port_type": "seaport",
+            "importance": "Germany's largest seaport, third-busiest in Europe"
+          },
+          {
+            "name": "Port of Bremerhaven",
+            "city": "Bremerhaven",
+            "port_type": "container",
+            "importance": "Major European container and automobile port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "Heidelberg University",
+          "city": "Heidelberg",
+          "public_private": "public",
+          "founded": 1386,
+          "is_major": 1,
+          "note": "Germany's oldest university"
+        },
+        {
+          "name": "Ludwig Maximilian University of Munich (LMU)",
+          "city": "Munich",
+          "public_private": "public",
+          "founded": 1472,
+          "is_major": 1
+        },
+        {
+          "name": "Technical University of Munich (TUM)",
+          "city": "Munich",
+          "public_private": "public",
+          "founded": 1868,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 93.0,
+        "mobile_penetration_pct": 135.0,
+        "internet_users": 77700000.0,
+        "mobile_subscriptions": 113000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate; mobile penetration counts subscriptions"
+      }
+    },
+    "Japan": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 4213000000000.0,
+        "gdp_per_capita_usd": 33806,
+        "gdp_ppp_usd": 6720000000000.0,
+        "gdp_ppp_per_capita": 53925,
+        "gdp_growth_pct": 1.7,
+        "inflation_pct": 3.2,
+        "unemployment_pct": 2.6,
+        "services_pct": 70.0,
+        "industry_pct": 29.0,
+        "agriculture_pct": 1.0,
+        "main_industries": [
+          "automotive",
+          "electronics",
+          "machinery",
+          "robotics",
+          "steel"
+        ],
+        "natural_resources": [
+          "limited mineral resources",
+          "fish",
+          "hydropower"
+        ],
+        "source": "World Bank Open Data",
+        "notes": "2023 figures, approximate"
+      },
+      "currency": {
+        "name": "Japanese Yen",
+        "code": "JPY",
+        "symbol": "¥",
+        "central_bank": "Bank of Japan",
+        "exchange_rate": 157.0,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Yen introduced 1871 under the Meiji modernization.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Vehicles and parts",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Machinery",
+            "category": "manufactured",
+            "share_pct": 14.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Electrical and electronic equipment",
+            "category": "manufactured",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Liquefied natural gas",
+            "category": "energy",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Crude oil",
+            "category": "energy",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Electrical and electronic equipment",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 20.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "China",
+            "share_pct": 18.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "South Korea",
+            "share_pct": 7.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 22.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "United States",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Australia",
+            "share_pct": 10.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Tokyo Haneda Airport",
+            "iata": "HND",
+            "icao": "RJTT",
+            "city": "Tokyo",
+            "is_international": 1
+          },
+          {
+            "name": "Narita International Airport",
+            "iata": "NRT",
+            "icao": "RJAA",
+            "city": "Tokyo (Narita)",
+            "is_international": 1
+          },
+          {
+            "name": "Kansai International Airport",
+            "iata": "KIX",
+            "icao": "RJBB",
+            "city": "Osaka (Kansai)",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 20000,
+          "high_speed_km": 3051,
+          "main_systems": [
+            "JR Group",
+            "Shinkansen high-speed network"
+          ],
+          "metro_systems": [
+            "Tokyo Metro",
+            "Osaka Metro",
+            "Nagoya Municipal Subway"
+          ],
+          "note": "JR network approx.; Shinkansen 2023",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 1213000,
+          "expressways_km": 9000,
+          "highways_note": "Expressway network of toll roads",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Nagoya",
+            "city": "Nagoya",
+            "port_type": "seaport",
+            "importance": "Busiest Japanese port by cargo volume"
+          },
+          {
+            "name": "Port of Yokohama",
+            "city": "Yokohama",
+            "port_type": "seaport",
+            "importance": "Major container port serving Tokyo Bay"
+          },
+          {
+            "name": "Port of Kobe",
+            "city": "Kobe",
+            "port_type": "seaport",
+            "importance": "Major international trade port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "University of Tokyo",
+          "city": "Tokyo",
+          "public_private": "public",
+          "founded": 1877,
+          "is_major": 1
+        },
+        {
+          "name": "Kyoto University",
+          "city": "Kyoto",
+          "public_private": "public",
+          "founded": 1897,
+          "is_major": 1
+        },
+        {
+          "name": "Waseda University",
+          "city": "Tokyo",
+          "public_private": "private",
+          "founded": 1882,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 85.0,
+        "mobile_penetration_pct": 147.0,
+        "internet_users": 104000000.0,
+        "mobile_subscriptions": 188000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate"
+      }
+    },
+    "Switzerland": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 884900000000.0,
+        "gdp_per_capita_usd": 100498,
+        "gdp_ppp_usd": 758000000000.0,
+        "gdp_ppp_per_capita": 86120,
+        "gdp_growth_pct": 0.7,
+        "inflation_pct": 2.1,
+        "unemployment_pct": 3.3,
+        "services_pct": 73.0,
+        "industry_pct": 26.0,
+        "agriculture_pct": 1.0,
+        "main_industries": [
+          "pharmaceuticals",
+          "precision instruments",
+          "watches",
+          "machinery",
+          "banking",
+          "food"
+        ],
+        "natural_resources": [
+          "hydropower",
+          "salt"
+        ],
+        "source": "IMF World Economic Outlook",
+        "notes": "2023 estimates, approximate"
+      },
+      "currency": {
+        "name": "Swiss Franc",
+        "code": "CHF",
+        "symbol": "CHF",
+        "central_bank": "Swiss National Bank",
+        "exchange_rate": 0.89,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Franc introduced 1850; traditional safe-haven currency.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Pharmaceuticals",
+            "category": "manufactured",
+            "share_pct": 38.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Watches and precision instruments",
+            "category": "manufactured",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Machinery and electronics",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Pharmaceuticals and chemicals",
+            "category": "manufactured",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Vehicles",
+            "category": "manufactured",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Machinery and electronics",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 21.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Germany",
+            "share_pct": 15.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "China",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Germany",
+            "share_pct": 20.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Italy",
+            "share_pct": 9.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "United States",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Zurich Airport",
+            "iata": "ZRH",
+            "icao": "LSZH",
+            "city": "Zurich",
+            "is_international": 1
+          },
+          {
+            "name": "Geneva Airport",
+            "iata": "GVA",
+            "icao": "LSGG",
+            "city": "Geneva",
+            "is_international": 1
+          },
+          {
+            "name": "EuroAirport Basel-Mulhouse-Freiburg",
+            "iata": "BSL",
+            "icao": "LFSB",
+            "city": "Basel",
+            "is_international": 1,
+            "note": "tri-national airport on the French border"
+          }
+        ],
+        "railways": {
+          "total_length_km": 3200,
+          "high_speed_km": 0,
+          "main_systems": [
+            "SBB CFF FFS",
+            "densest rail network in Europe per area"
+          ],
+          "metro_systems": [
+            "none; extensive S-Bahn networks instead"
+          ],
+          "note": "approximate; landlocked country - no seaports, Rhine river ports used",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 84000,
+          "expressways_km": 1500,
+          "highways_note": "Autobahn/motorway network through the Alps via tunnels",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Basel (Rhine ports)",
+            "city": "Basel",
+            "port_type": "river port",
+            "importance": "Switzerland's only cargo port access via the Rhine, handling bulk goods"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "ETH Zurich",
+          "city": "Zurich",
+          "public_private": "public",
+          "founded": 1855,
+          "is_major": 1,
+          "note": "consistently ranked among the world's top technical universities"
+        },
+        {
+          "name": "EPFL",
+          "city": "Lausanne",
+          "public_private": "public",
+          "founded": 1853,
+          "is_major": 1
+        },
+        {
+          "name": "University of Zurich",
+          "city": "Zurich",
+          "public_private": "public",
+          "founded": 1833,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 94.0,
+        "mobile_penetration_pct": 135.0,
+        "internet_users": 8200000.0,
+        "mobile_subscriptions": 11900000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate"
+      }
+    },
+    "Brazil": {
+      "economy": {
+        "year": 2023,
+        "gdp_usd": 2173000000000.0,
+        "gdp_per_capita_usd": 10043,
+        "gdp_ppp_usd": 4020000000000.0,
+        "gdp_ppp_per_capita": 18579,
+        "gdp_growth_pct": 2.9,
+        "inflation_pct": 4.6,
+        "unemployment_pct": 8.0,
+        "services_pct": 62.0,
+        "industry_pct": 21.0,
+        "agriculture_pct": 7.0,
+        "main_industries": [
+          "agribusiness",
+          "oil and gas",
+          "mining",
+          "automotive",
+          "aviation"
+        ],
+        "natural_resources": [
+          "iron ore",
+          "bauxite",
+          "oil",
+          "soybeans",
+          "coffee",
+          "timber"
+        ],
+        "source": "World Bank Open Data",
+        "notes": "2023 figures, approximate"
+      },
+      "currency": {
+        "name": "Brazilian Real",
+        "code": "BRL",
+        "symbol": "R$",
+        "central_bank": "Banco Central do Brasil",
+        "exchange_rate": 5.1,
+        "exchange_rate_date": "2024-06-01",
+        "historical_note": "Real introduced 1994 as part of the Plano Real stabilization program.",
+        "source": "Central bank websites (national)",
+        "notes": "approximate market rate"
+      },
+      "trade": {
+        "items": [
+          {
+            "direction": "export",
+            "name": "Soybeans and soybean products",
+            "category": "agriculture",
+            "share_pct": 14.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Iron ore",
+            "category": "mining",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "name": "Crude oil",
+            "category": "energy",
+            "share_pct": 10.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Machinery and electrical equipment",
+            "category": "manufactured",
+            "share_pct": 18.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Chemicals and fertilizers",
+            "category": "manufactured",
+            "share_pct": 12.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "name": "Vehicles and parts",
+            "category": "manufactured",
+            "share_pct": 8.0,
+            "year": 2023
+          }
+        ],
+        "partners": [
+          {
+            "direction": "export",
+            "partner_name": "China",
+            "share_pct": 31.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "United States",
+            "share_pct": 11.0,
+            "year": 2023
+          },
+          {
+            "direction": "export",
+            "partner_name": "Argentina",
+            "share_pct": 5.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "China",
+            "share_pct": 24.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "United States",
+            "share_pct": 18.0,
+            "year": 2023
+          },
+          {
+            "direction": "import",
+            "partner_name": "Argentina",
+            "share_pct": 6.0,
+            "year": 2023
+          }
+        ]
+      },
+      "infrastructure": {
+        "airports": [
+          {
+            "name": "Sao Paulo/Guarulhos International Airport",
+            "iata": "GRU",
+            "icao": "SBGR",
+            "city": "Sao Paulo",
+            "is_international": 1
+          },
+          {
+            "name": "Rio Galeao International Airport",
+            "iata": "GIG",
+            "icao": "SBGL",
+            "city": "Rio de Janeiro",
+            "is_international": 1
+          },
+          {
+            "name": "Brasilia International Airport",
+            "iata": "BSB",
+            "icao": "SBBR",
+            "city": "Brasilia",
+            "is_international": 1
+          }
+        ],
+        "railways": {
+          "total_length_km": 30000,
+          "high_speed_km": 0,
+          "main_systems": [
+            "Cargo-dominated network",
+            "limited passenger service"
+          ],
+          "metro_systems": [
+            "Sao Paulo Metro",
+            "Rio de Janeiro Metro",
+            "Brasilia Metro"
+          ],
+          "note": "approximate network length; freight-oriented",
+          "source": "World Bank Open Data",
+          "reference_year": 2023
+        },
+        "roads": {
+          "total_length_km": 2000000,
+          "expressways_km": 11000,
+          "highways_note": "Federal highway (rodovia) network including BR-101 and BR-116",
+          "note": "approximate total network",
+          "source": "World Bank Open Data",
+          "reference_year": 2022
+        },
+        "ports": [
+          {
+            "name": "Port of Santos",
+            "city": "Santos (Sao Paulo)",
+            "port_type": "container",
+            "importance": "Busiest port in South America"
+          },
+          {
+            "name": "Port of Paranagua",
+            "city": "Paranagua",
+            "port_type": "seaport",
+            "importance": "Major grain and container port"
+          },
+          {
+            "name": "Port of Itaqui",
+            "city": "Sao Luis",
+            "port_type": "seaport",
+            "importance": "Major bulk and mineral export port"
+          }
+        ]
+      },
+      "universities": [
+        {
+          "name": "University of Sao Paulo (USP)",
+          "city": "Sao Paulo",
+          "public_private": "public",
+          "founded": 1934,
+          "is_major": 1
+        },
+        {
+          "name": "University of Campinas (UNICAMP)",
+          "city": "Campinas",
+          "public_private": "public",
+          "founded": 1966,
+          "is_major": 1
+        },
+        {
+          "name": "Federal University of Rio de Janeiro (UFRJ)",
+          "city": "Rio de Janeiro",
+          "public_private": "public",
+          "founded": 1920,
+          "is_major": 1
+        }
+      ],
+      "internet": {
+        "year": 2023,
+        "internet_penetration_pct": 84.0,
+        "mobile_penetration_pct": 106.0,
+        "internet_users": 187000000.0,
+        "mobile_subscriptions": 223000000.0,
+        "source": "DataReportal Digital Reports",
+        "note": "approximate"
+      }
+    }
+  }
+}

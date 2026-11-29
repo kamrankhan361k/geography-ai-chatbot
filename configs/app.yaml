@@ -1,0 +1,3 @@
+app_name: Geography AI Chatbot
+version: 0.1.0
+# Environment-specific overrides live in .env - this file is for static config.

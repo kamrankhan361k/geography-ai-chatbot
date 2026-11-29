@@ -1,0 +1,1122 @@
+{
+  "_note": "Phase 5 seed: famous people and movies. All entries are widely documented public figures and internationally recognized films. Biographical dates use ISO format where known. Extend freely - loader is repeatable.",
+  "countries": {
+    "Pakistan": {
+      "people": [
+        {
+          "name": "Nusrat Fateh Ali Khan",
+          "profession": "Qawwali singer",
+          "category": "musicians",
+          "birth_date": "1948-10-13",
+          "death_date": "1997-08-16",
+          "short_bio": "One of the greatest voices in Sufi devotional music, credited with popularizing qawwali worldwide.",
+          "achievements": "Numerous international collaborations; honorary degrees; UNESCO Artist for Peace considerations",
+          "known_for": "Qawwali music, 'Mustt Mustt', soundtrack work with Peter Gabriel"
+        },
+        {
+          "name": "Mahira Khan",
+          "profession": "Actress",
+          "category": "actors",
+          "birth_date": "1984-12-21",
+          "short_bio": "Leading actress of Pakistani cinema and television.",
+          "achievements": "Multiple Lux Style Awards; starred in 'Bol', 'Ho Mann Jahaan', 'Verna' and 'The Legend of Maula Jatt'",
+          "known_for": "Bol (2011), Humsafar (TV)"
+        },
+        {
+          "name": "Fawad Khan",
+          "profession": "Actor and singer",
+          "category": "actors",
+          "birth_date": "1981-11-29",
+          "short_bio": "Actor and former musician, popular in Pakistan and India.",
+          "achievements": "Filmfare Award for 'Khoobsurat'; Lux Style Awards; returned to Pakistani cinema with 'The Legend of Maula Jatt'",
+          "known_for": "Humsafar (TV), Khoobsurat (2014)"
+        },
+        {
+          "name": "Wasim Akram",
+          "profession": "Cricketer",
+          "category": "cricketers",
+          "birth_date": "1966-06-03",
+          "short_bio": "Left-arm fast bowler, widely regarded as one of the greatest bowlers in cricket history.",
+          "achievements": "414 Test wickets; 502 ODI wickets; 1992 World Cup winner as player, mentor roles later",
+          "known_for": "Sultan of Swing"
+        },
+        {
+          "name": "Imran Khan",
+          "profession": "Cricketer and politician",
+          "category": "politicians",
+          "birth_date": "1952-10-05",
+          "short_bio": "Captained Pakistan to the 1992 Cricket World Cup; founded PTI; Prime Minister 2018-2022.",
+          "achievements": "1992 Cricket World Cup-winning captain; founded Shaukat Khanum Memorial Cancer Hospital",
+          "known_for": "1992 World Cup, PTI party, philanthropy"
+        },
+        {
+          "name": "Dr. Abdus Salam",
+          "profession": "Theoretical physicist",
+          "category": "scientists",
+          "birth_date": "1926-01-29",
+          "death_date": "1996-11-21",
+          "short_bio": "First Muslim Nobel laureate in science; worked on electroweak unification.",
+          "achievements": "Nobel Prize in Physics 1979",
+          "known_for": "Electroweak theory, ICTP Trieste founder"
+        },
+        {
+          "name": "Malala Yousafzai",
+          "profession": "Education activist",
+          "category": "nobel laureates",
+          "birth_date": "1997-07-12",
+          "short_bio": "Advocate for girls' education who survived a 2012 Taliban assassination attempt.",
+          "achievements": "Nobel Peace Prize 2014 (youngest laureate at the time)",
+          "known_for": "Girls' education advocacy, Malala Fund"
+        },
+        {
+          "name": "Allama Muhammad Iqbal",
+          "profession": "Poet and philosopher",
+          "category": "poets",
+          "birth_date": "1877-11-09",
+          "death_date": "1938-04-21",
+          "short_bio": "National poet of Pakistan whose philosophical poetry inspired the Pakistan Movement.",
+          "achievements": "Author of 'Reconstruction of Religious Thought in Islam'; named national poet",
+          "known_for": "Shikwa, Jawab-e-Shikwa, concept of separate Muslim nationhood"
+        },
+        {
+          "name": "Shoaib Akhtar",
+          "profession": "Cricketer",
+          "category": "cricketers",
+          "birth_date": "1975-08-13",
+          "short_bio": "Fastest bowler in recorded cricket history.",
+          "achievements": "Recorded delivery of 161.3 km/h in 2003",
+          "known_for": "Rawalpindi Express"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Bol",
+          "release_year": 2011,
+          "genre": "Drama",
+          "director": "Shoaib Mansoor",
+          "actors": [
+            "Humaima Malik",
+            "Manzar Sehbai",
+            "Atif Aslam",
+            "Mahira Khan"
+          ],
+          "description": "A family drama confronting patriarchy and religious extremism; one of Pakistan's highest-grossing films.",
+          "awards": [
+            "Lux Style Award for Best Film"
+          ],
+          "rating": "8.3 (IMDb)"
+        },
+        {
+          "title": "Khuda Kay Liye",
+          "release_year": 2007,
+          "genre": "Drama",
+          "director": "Shoaib Mansoor",
+          "actors": [
+            "Shaan Shahid",
+            "Fawad Khan",
+            "Iman Ali"
+          ],
+          "description": "Landmark film about music, religion and identity after 9/11; revived Pakistani cinema.",
+          "awards": [
+            "Silver Pyramid, Cairo International Film Festival"
+          ]
+        },
+        {
+          "title": "Waar",
+          "release_year": 2013,
+          "genre": "Action thriller",
+          "director": "Bilal Lashari",
+          "actors": [
+            "Shaan Shahid",
+            "Hamza Ali Abbasi",
+            "Ayesha Khan"
+          ],
+          "description": "Counter-terrorism action film based on real operations; record box office at release."
+        },
+        {
+          "title": "Joyland",
+          "release_year": 2022,
+          "genre": "Drama",
+          "director": "Saim Sadiq",
+          "actors": [
+            "Ali Junejo",
+            "Rasti Farooq",
+            "Alina Khan"
+          ],
+          "description": " Cannes Un Certain Regard Jury Prize winner; story of a young man joining an erotic dance theater.",
+          "awards": [
+            "Un Certain Regard Jury Prize, Cannes 2022"
+          ]
+        },
+        {
+          "title": "The Legend of Maula Jatt",
+          "release_year": 2022,
+          "genre": "Action drama",
+          "director": "Bilal Lashari",
+          "actors": [
+            "Fawad Khan",
+            "Mahira Khan",
+            "Hamza Ali Abbasi"
+          ],
+          "description": "Highest-grossing Pakistani film of all time; epic reboot of the 1979 classic.",
+          "awards": [
+            "Multiple national film awards"
+          ]
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Humsafar",
+          "years": "2011-2012",
+          "genre": "Romance drama",
+          "description": "Blockbuster drama serial starring Fawad Khan and Mahira Khan; widely distributed internationally."
+        },
+        {
+          "title": "Zindagi Gulzar Hai",
+          "years": "2012-2013",
+          "genre": "Drama",
+          "description": "Critically acclaimed serial starring Sanam Saeed and Fawad Khan."
+        }
+      ],
+      "film_industry": {
+        "name": "Lollywood",
+        "hub_city": "Lahore",
+        "description": "Pakistani film industry centered in Lahore, producing Urdu and Punjabi films; underwent a revival after 2007."
+      }
+    },
+    "Turkey": {
+      "people": [
+        {
+          "name": "Mustafa Kemal Ataturk",
+          "profession": "Statesman",
+          "category": "political leaders",
+          "birth_date": "1881-05-19",
+          "death_date": "1938-11-10",
+          "short_bio": "Founder and first President of the Republic of Turkey.",
+          "achievements": "Led the Turkish War of Independence; founded the secular republic; comprehensive modernization reforms",
+          "known_for": "Founding father of modern Turkey"
+        },
+        {
+          "name": "Orhan Pamuk",
+          "profession": "Novelist",
+          "category": "writers",
+          "birth_date": "1952-06-07",
+          "short_bio": "Turkey's most internationally recognized novelist.",
+          "achievements": "Nobel Prize in Literature 2006",
+          "known_for": "My Name Is Red, Snow, Istanbul: Memories of a City"
+        },
+        {
+          "name": "Nazim Hikmet",
+          "profession": "Poet",
+          "category": "poets",
+          "birth_date": "1902-01-15",
+          "death_date": "1963-06-03",
+          "short_bio": "Revolutionary romantic poet, among the most influential in Turkish literature.",
+          "known_for": "Human Landscapes, Memleketimden Insan Manzaralari"
+        },
+        {
+          "name": "Tarkan",
+          "profession": "Pop singer",
+          "category": "musicians",
+          "birth_date": "1972-10-17",
+          "short_bio": "Best-selling Turkish pop artist known across Europe.",
+          "known_for": "Simarik (Kiss Kiss), Dudu"
+        },
+        {
+          "name": "Arda Turan",
+          "profession": "Footballer",
+          "category": "footballers",
+          "birth_date": "1987-01-30",
+          "short_bio": "Midfielder; most capped Turkish player for many years.",
+          "achievements": "La Liga and Champions League winner with Atletico Madrid and Barcelona",
+          "known_for": "Galatasaray, Atletico Madrid, Barcelona"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Winter Sleep (Kis Uykusu)",
+          "release_year": 2014,
+          "genre": "Drama",
+          "director": "Nuri Bilge Ceylan",
+          "actors": [
+            "Haluk Bilginer",
+            "Melisa Sozen",
+            "Demet Akbag"
+          ],
+          "description": "Palme d'Or winner at Cannes 2014; a hotelier's introspective winter in Cappadocia.",
+          "awards": [
+            "Palme d'Or, Cannes 2014"
+          ],
+          "rating": "8.1 (IMDb)"
+        },
+        {
+          "title": "Once Upon a Time in Anatolia (Bir Zamanlar Anadolu'da)",
+          "release_year": 2011,
+          "genre": "Crime drama",
+          "director": "Nuri Bilge Ceylan",
+          "actors": [
+            "Muhammet Uzuner",
+            "Yilmaz Erdogan",
+            "Taner Birsel"
+          ],
+          "description": "Grand Prix at Cannes 2011; a night-long search for a burial site.",
+          "awards": [
+            "Grand Prix, Cannes 2011"
+          ]
+        },
+        {
+          "title": "Mustang",
+          "release_year": 2015,
+          "genre": "Drama",
+          "director": "Deniz Gamze Erguven",
+          "actors": [
+            "Gunes Sensoy",
+            "Doga Zeynep Doguslu"
+          ],
+          "description": "Five sisters confined by tradition; Oscar nominee for Best Foreign Language Film.",
+          "awards": [
+            "Cesar for Best First Film; Academy Award nominee"
+          ]
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Dirilis: Ertugrul",
+          "years": "2014-2019",
+          "genre": "Historical epic",
+          "description": "Global phenomenon about the father of the Ottoman dynasty; huge international audience, especially in South Asia."
+        },
+        {
+          "title": "Ask-i Memnu (Forbidden Love)",
+          "years": "2008-2010",
+          "genre": "Romance drama",
+          "description": "Adaptation of Halit Ziya Usakligil's classic novel."
+        }
+      ],
+      "film_industry": {
+        "name": "Yesilcam (modern Turkish cinema)",
+        "hub_city": "Istanbul",
+        "description": "Turkish film industry named after Istanbul's Yesilcam Street; internationally recognized through festival auteurs and serialized dramas."
+      }
+    },
+    "China": {
+      "people": [
+        {
+          "name": "Confucius",
+          "profession": "Philosopher",
+          "category": "philosophers",
+          "birth_date": "c. 551 BCE",
+          "death_date": "c. 479 BCE",
+          "short_bio": "Teacher and philosopher whose ideas shaped East Asian ethics and society for millennia.",
+          "known_for": "Confucianism, Analects"
+        },
+        {
+          "name": "Li Bai",
+          "profession": "Poet",
+          "category": "poets",
+          "birth_date": "701",
+          "death_date": "762",
+          "short_bio": "Tang dynasty romantic poet, called the 'Immortal Poet'.",
+          "known_for": "Drinking Alone by Moonlight; 'Wang Changling' frontier poems"
+        },
+        {
+          "name": "Bruce Lee",
+          "profession": "Martial artist and actor",
+          "category": "actors",
+          "birth_date": "1940-11-27",
+          "death_date": "1973-07-20",
+          "short_bio": "Martial arts icon who brought kung fu cinema to global audiences.",
+          "achievements": "Created Jeet Kune Do; 'Enter the Dragon' is a genre landmark",
+          "known_for": "Enter the Dragon, Fist of Fury"
+        },
+        {
+          "name": "Yao Ming",
+          "profession": "Basketball player",
+          "category": "athletes",
+          "birth_date": "1980-09-12",
+          "short_bio": "Hall of Fame center who globalized the NBA in China.",
+          "achievements": "NBA All-Star 8 times; Naismith Memorial Hall of Fame 2016",
+          "known_for": "Houston Rockets"
+        },
+        {
+          "name": "Tu Youyou",
+          "profession": "Pharmaceutical chemist",
+          "category": "scientists",
+          "birth_date": "1930-12-30",
+          "short_bio": "Discovered artemisinin, saving millions of malaria patients.",
+          "achievements": "Nobel Prize in Physiology or Medicine 2015",
+          "known_for": "Artemisinin-based antimalarials"
+        },
+        {
+          "name": "Jack Ma",
+          "profession": "Entrepreneur",
+          "category": "entrepreneurs",
+          "birth_date": "1964-09-10",
+          "short_bio": "Founder of Alibaba Group, e-commerce pioneer.",
+          "known_for": "Alibaba, Taobao, Ant Group"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Farewell My Concubine (Ba Wang Bie Ji)",
+          "release_year": 1993,
+          "genre": "Drama",
+          "director": "Chen Kaige",
+          "actors": [
+            "Leslie Cheung",
+            "Zhang Fengyi",
+            "Gong Li"
+          ],
+          "description": "Epic spanning decades of 20th-century Chinese history through Peking opera.",
+          "awards": [
+            "Palme d'Or, Cannes 1993"
+          ],
+          "rating": "8.5 (IMDb)"
+        },
+        {
+          "title": "Raise the Red Lantern (Da Hong Deng Long Gao Gao Gua)",
+          "release_year": 1991,
+          "genre": "Drama",
+          "director": "Zhang Yimou",
+          "actors": [
+            "Gong Li"
+          ],
+          "description": "A young concubine navigates a wealthy household's rituals.",
+          "awards": [
+            "Silver Lion, Venice 1991; Academy Award nominee"
+          ]
+        },
+        {
+          "title": "Crouching Tiger, Hidden Dragon (Wo Hu Cang Long)",
+          "release_year": 2000,
+          "genre": "Wuxia",
+          "director": "Ang Lee",
+          "actors": [
+            "Chow Yun-fat",
+            "Michelle Yeoh",
+            "Zhang Ziyi"
+          ],
+          "description": "Martial-arts epic that became the highest-grossing foreign-language film in the US.",
+          "awards": [
+            "Academy Award for Best Foreign Language Film 2001; 4 Oscars total"
+          ],
+          "rating": "7.9 (IMDb)"
+        },
+        {
+          "title": "To Live (Huo Zhe)",
+          "release_year": 1994,
+          "genre": "Drama",
+          "director": "Zhang Yimou",
+          "actors": [
+            "Ge You",
+            "Gong Li"
+          ],
+          "description": "One family's endurance through decades of upheaval; Best Actor at Cannes for Ge You.",
+          "awards": [
+            "Best Actor, Cannes 1994"
+          ]
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Nirvana in Fire (Lang Ya Bang)",
+          "years": "2015",
+          "genre": "Historical political drama",
+          "description": "Critically acclaimed wuxia-political series with huge domestic and international streaming success."
+        },
+        {
+          "title": "The Three-Body Problem (Chinese adaptation)",
+          "years": "2023",
+          "genre": "Sci-fi",
+          "description": "Prestige adaptation of Liu Cixin's novel ('Three-Body')."
+        }
+      ],
+      "film_industry": {
+        "name": "Chinese film industry",
+        "hub_city": "Beijing / Shanghai / Hengdian",
+        "description": "World's second-largest film market by box office, with Hengdian World Studios as one of the largest studio complexes globally."
+      }
+    },
+    "India": {
+      "people": [
+        {
+          "name": "Mahatma Gandhi",
+          "profession": "Independence leader",
+          "category": "political leaders",
+          "birth_date": "1869-10-02",
+          "death_date": "1948-01-30",
+          "short_bio": "Leader of the nonviolent independence movement against British rule.",
+          "achievements": "Led India to independence in 1947; global icon of nonviolent resistance",
+          "known_for": "Satyagraha, Salt March, ahimsa"
+        },
+        {
+          "name": "Sachin Tendulkar",
+          "profession": "Cricketer",
+          "category": "cricketers",
+          "birth_date": "1973-04-24",
+          "short_bio": "Widely called the greatest batsman in cricket history.",
+          "achievements": "34,357 international runs; 100 international centuries; 2011 World Cup winner",
+          "known_for": "Little Master"
+        },
+        {
+          "name": "Amitabh Bachchan",
+          "profession": "Actor",
+          "category": "actors",
+          "birth_date": "1942-10-11",
+          "short_bio": "Legendary actor, dominant figure of Hindi cinema for five decades.",
+          "achievements": "Four National Film Awards; Padma Vibhushan; Legion of Honour",
+          "known_for": "Sholay, Deewaar, Black, Piku"
+        },
+        {
+          "name": "Shah Rukh Khan",
+          "profession": "Actor",
+          "category": "actors",
+          "birth_date": "1965-11-02",
+          "short_bio": "'King Khan' - global superstar of Bollywood and one of the world's biggest film stars.",
+          "achievements": "Numerous Filmfare Awards; huge diaspora and global box office reach",
+          "known_for": "Dilwale Dulhania Le Jayenge, My Name Is Khan, Pathaan"
+        },
+        {
+          "name": "A.R. Rahman",
+          "profession": "Composer",
+          "category": "musicians",
+          "birth_date": "1967-01-06",
+          "short_bio": "Composer blending Indian classical music with electronic and world music.",
+          "achievements": "Two Academy Awards for 'Slumdog Millionaire'; two Grammys",
+          "known_for": "Slumdog Millionaire score, 'Jai Ho'"
+        },
+        {
+          "name": "C.V. Raman",
+          "profession": "Physicist",
+          "category": "scientists",
+          "birth_date": "1888-11-07",
+          "death_date": "1970-11-21",
+          "short_bio": "Discovered the Raman effect in light scattering.",
+          "achievements": "Nobel Prize in Physics 1930",
+          "known_for": "Raman effect, Raman spectroscopy"
+        },
+        {
+          "name": "Mother Teresa",
+          "profession": "Catholic nun and missionary",
+          "category": "nobel laureates",
+          "birth_date": "1910-08-26",
+          "death_date": "1997-09-05",
+          "short_bio": "Founded the Missionaries of Charity in Kolkata, serving the poorest.",
+          "achievements": "Nobel Peace Prize 1979; canonized 2016",
+          "known_for": "Missionaries of Charity"
+        },
+        {
+          "name": "Viswanathan Anand",
+          "profession": "Chess grandmaster",
+          "category": "athletes",
+          "birth_date": "1969-12-11",
+          "short_bio": "Five-time World Chess Champion who inspired India's chess boom.",
+          "achievements": "World Champion 2000-2002 (FIDE), 2007-2013 (undisputed)",
+          "known_for": "Lightning-fast calculation; Vishy"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Mother India",
+          "release_year": 1957,
+          "genre": "Drama",
+          "director": "Mehboob Khan",
+          "actors": [
+            "Nargis",
+            "Sunil Dutt",
+            "Rajendra Kumar"
+          ],
+          "description": "Epic about rural hardship and maternal sacrifice; first Indian film nominated for the Academy Award for Best Foreign Language Film.",
+          "awards": [
+            "Academy Award nominee; Cannes nomination"
+          ],
+          "rating": "8.0 (IMDb)"
+        },
+        {
+          "title": "Lagaan",
+          "release_year": 2001,
+          "genre": "Sports drama",
+          "director": "Ashutosh Gowariker",
+          "actors": [
+            "Aamir Khan",
+            "Gracy Singh"
+          ],
+          "description": "Villagers challenge British colonizers to a cricket match to cancel taxes.",
+          "awards": [
+            "Academy Award nominee (Best Foreign Language Film); 8 Filmfare Awards"
+          ]
+        },
+        {
+          "title": "3 Idiots",
+          "release_year": 2009,
+          "genre": "Comedy drama",
+          "director": "Rajkumar Hirani",
+          "actors": [
+            "Aamir Khan",
+            "R. Madhavan",
+            "Sharman Joshi",
+            "Kareena Kapoor"
+          ],
+          "description": "Satire of the Indian education system; a massive domestic and diaspora hit.",
+          "awards": [
+            "Multiple Filmfare Awards"
+          ],
+          "rating": "8.4 (IMDb)"
+        },
+        {
+          "title": "Dangal",
+          "release_year": 2016,
+          "genre": "Sports biopic",
+          "director": "Nitesh Tiwari",
+          "actors": [
+            "Aamir Khan",
+            "Fatima Sana Shaikh",
+            "Sanya Malhotra"
+          ],
+          "description": "Story of wrestler Mahavir Singh Phogat training his daughters to gold.",
+          "awards": [
+            "Highest-grossing Indian film of its time in China and worldwide"
+          ],
+          "rating": "8.3 (IMDb)"
+        },
+        {
+          "title": "RRR",
+          "release_year": 2022,
+          "genre": "Action epic",
+          "director": "S. S. Rajamouli",
+          "actors": [
+            "N.T. Rama Rao Jr.",
+            "Ram Charan"
+          ],
+          "description": "Fictionalized story of revolutionaries Komaram Bheem and Alluri Sitarama Raju.",
+          "awards": [
+            "Academy Award for Best Original Song ('Naatu Naatu'); Golden Globe winner"
+          ],
+          "rating": "7.8 (IMDb)"
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Sacred Games",
+          "years": "2018-2019",
+          "genre": "Crime thriller",
+          "description": "Netflix's first Indian original series; major international reach."
+        },
+        {
+          "title": "Panchayat",
+          "years": "2020-",
+          "genre": "Comedy drama",
+          "description": "Beloved series about a city graduate working as a village secretary."
+        }
+      ],
+      "film_industry": {
+        "name": "Bollywood (Hindi cinema)",
+        "hub_city": "Mumbai",
+        "description": "Largest film industry in the world by number of films produced; 'Bollywood' refers to the Hindi-language sector of India's multi-language industries."
+      }
+    },
+    "Germany": {
+      "people": [
+        {
+          "name": "Albert Einstein",
+          "profession": "Theoretical physicist",
+          "category": "scientists",
+          "birth_date": "1879-03-14",
+          "death_date": "1955-04-18",
+          "short_bio": "Developed the theory of relativity, transforming modern physics.",
+          "achievements": "Nobel Prize in Physics 1921 (photoelectric effect)",
+          "known_for": "E=mc^2, general relativity"
+        },
+        {
+          "name": "Ludwig van Beethoven",
+          "profession": "Composer",
+          "category": "musicians",
+          "birth_date": "1770-12-17",
+          "death_date": "1827-03-26",
+          "short_bio": "Bridge between Classical and Romantic eras; composed despite deafness.",
+          "known_for": "Symphony No. 9, Moonlight Sonata, Fidelio"
+        },
+        {
+          "name": "Karl Marx",
+          "profession": "Philosopher and economist",
+          "category": "philosophers",
+          "birth_date": "1818-05-05",
+          "death_date": "1883-03-14",
+          "short_bio": "Co-author of 'The Communist Manifesto'; foundational figure of socialist thought.",
+          "known_for": "Das Kapital, historical materialism"
+        },
+        {
+          "name": "Angela Merkel",
+          "profession": "Politician",
+          "category": "political leaders",
+          "birth_date": "1954-07-17",
+          "short_bio": "First female Chancellor of Germany (2005-2021).",
+          "achievements": "Named 'Person of the Year' by Time in 2015; led EU's largest economy through multiple crises",
+          "known_for": "16 years as Chancellor"
+        },
+        {
+          "name": "Michael Schumacher",
+          "profession": "Formula 1 driver",
+          "category": "athletes",
+          "birth_date": "1969-01-03",
+          "short_bio": "Seven-time Formula 1 World Champion, tied for the most in history.",
+          "achievements": "91 Grand Prix wins; 7 world titles",
+          "known_for": "Ferrari dominance era 2000-2004"
+        },
+        {
+          "name": "Guenter Grass",
+          "profession": "Novelist",
+          "category": "writers",
+          "birth_date": "1927-10-16",
+          "death_date": "2015-04-13",
+          "short_bio": "Author of 'The Tin Drum', confronting German history.",
+          "achievements": "Nobel Prize in Literature 1999",
+          "known_for": "The Tin Drum, Danzig Trilogy"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Metropolis",
+          "release_year": 1927,
+          "genre": "Sci-fi silent epic",
+          "director": "Fritz Lang",
+          "actors": [
+            "Brigitte Helm",
+            "Alfred Abel",
+            "Gustav Frohlich"
+          ],
+          "description": "Pioneering science-fiction landmark of the silent era.",
+          "awards": [
+            "UNESCO Memory of the World register"
+          ],
+          "rating": "8.3 (IMDb)"
+        },
+        {
+          "title": "The Lives of Others (Das Leben der Anderen)",
+          "release_year": 2006,
+          "genre": "Thriller drama",
+          "director": "Florian Henckel von Donnersmarck",
+          "actors": [
+            "Ulrich Muhe",
+            "Martina Gedeck",
+            "Sebastian Koch"
+          ],
+          "description": "Stasi surveillance of a playwright in East Berlin.",
+          "awards": [
+            "Academy Award for Best Foreign Language Film 2007"
+          ],
+          "rating": "8.4 (IMDb)"
+        },
+        {
+          "title": "Good Bye, Lenin!",
+          "release_year": 2003,
+          "genre": "Tragicomedy",
+          "director": "Wolfgang Becker",
+          "actors": [
+            "Daniel Bruehl",
+            "Katrin Sass"
+          ],
+          "description": "A son recreates the GDR for his ailing mother after the Wall falls.",
+          "awards": [
+            "Blue Angel at Berlin 2003"
+          ]
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Dark",
+          "years": "2017-2020",
+          "genre": "Sci-fi thriller",
+          "description": "Time-travel mystery series; Netflix's first German original and a global hit."
+        },
+        {
+          "title": "Deutschland 83",
+          "years": "2015",
+          "genre": "Cold War spy drama",
+          "description": "Young East German agent infiltrates the West."
+        }
+      ],
+      "film_industry": {
+        "name": "German cinema",
+        "hub_city": "Berlin / Potsdam (Babelsberg)",
+        "description": "Historic film tradition (silent-era expressionism) and Europe's largest film economy; Babelsberg is Europe's oldest large-scale studio complex."
+      }
+    },
+    "Japan": {
+      "people": [
+        {
+          "name": "Akira Kurosawa",
+          "profession": "Film director",
+          "category": "directors",
+          "birth_date": "1910-03-23",
+          "death_date": "1998-09-06",
+          "short_bio": "Influential director whose work shaped global cinema.",
+          "achievements": "Honorary Academy Award 1990; Palme d'Or for 'Rashomon'",
+          "known_for": "Seven Samurai, Rashomon, Ran"
+        },
+        {
+          "name": "Hayao Miyazaki",
+          "profession": "Animator and director",
+          "category": "directors",
+          "birth_date": "1941-01-05",
+          "short_bio": "Co-founder of Studio Ghibli; master of animated storytelling.",
+          "achievements": "Academy Award for 'Spirited Away' (2003); Academy Honorary Award 2024",
+          "known_for": "Spirited Away, My Neighbor Totoro, Princess Mononoke"
+        },
+        {
+          "name": "Haruki Murakami",
+          "profession": "Novelist",
+          "category": "writers",
+          "birth_date": "1949-01-12",
+          "short_bio": "Internationally best-selling author of magical realist fiction.",
+          "known_for": "Norwegian Wood, Kafka on the Shore, 1Q84"
+        },
+        {
+          "name": "Hideki Yukawa",
+          "profession": "Theoretical physicist",
+          "category": "scientists",
+          "birth_date": "1907-01-23",
+          "death_date": "1981-09-08",
+          "short_bio": "First Japanese Nobel laureate; predicted the meson.",
+          "achievements": "Nobel Prize in Physics 1949",
+          "known_for": "Meson theory"
+        },
+        {
+          "name": "Naomi Osaka",
+          "profession": "Tennis player",
+          "category": "athletes",
+          "birth_date": "1997-10-16",
+          "short_bio": "Four-time Grand Slam champion and global sports icon.",
+          "achievements": "US Open 2018, 2020; Australian Open 2019, 2021",
+          "known_for": "First Japanese player to win a Grand Slam singles title"
+        },
+        {
+          "name": "Soichiro Honda",
+          "profession": "Engineer and industrialist",
+          "category": "entrepreneurs",
+          "birth_date": "1906-11-17",
+          "death_date": "1991-08-05",
+          "short_bio": "Founded Honda Motor Co.; pioneered affordable motorcycles and cars.",
+          "known_for": "Honda Motor Co."
+        }
+      ],
+      "movies": [
+        {
+          "title": "Rashomon",
+          "release_year": 1950,
+          "genre": "Psychological thriller",
+          "director": "Akira Kurosawa",
+          "actors": [
+            "Toshiro Mifune",
+            "Machiko Kyo"
+          ],
+          "description": "A crime retold from contradictory perspectives; won the Golden Lion at Venice.",
+          "awards": [
+            "Golden Lion, Venice 1951; Honorary Academy Award 1952"
+          ],
+          "rating": "8.2 (IMDb)"
+        },
+        {
+          "title": "Seven Samurai (Shichinin no Samurai)",
+          "release_year": 1954,
+          "genre": "Action drama",
+          "director": "Akira Kurosawa",
+          "actors": [
+            "Toshiro Mifune",
+            "Takashi Shimura"
+          ],
+          "description": "Villagers hire masterless samurai to defend against bandits; endlessly remade worldwide.",
+          "awards": [
+            "Silver Lion, Venice 1954"
+          ],
+          "rating": "8.6 (IMDb)"
+        },
+        {
+          "title": "Tokyo Story (Tokyo Monogatari)",
+          "release_year": 1953,
+          "genre": "Drama",
+          "director": "Yasujiro Ozu",
+          "actors": [
+            "Chishu Ryu",
+            "Chieko Higashiyama"
+          ],
+          "description": "Elderly parents visit their adult children in post-war Tokyo; frequently cited among the greatest films ever made.",
+          "rating": "8.2 (IMDb)"
+        },
+        {
+          "title": "Spirited Away (Sen to Chihiro no Kamikakushi)",
+          "release_year": 2001,
+          "genre": "Animated fantasy",
+          "director": "Hayao Miyazaki",
+          "actors": [
+            "Rumi Hiiragi (voice)",
+            "Miyu Irino (voice)"
+          ],
+          "description": "A girl works in a bathhouse for spirits to free her parents; highest-grossing film in Japanese history for many years.",
+          "awards": [
+            "Academy Award for Best Animated Feature 2003; Berlin Golden Bear 2002"
+          ],
+          "rating": "8.6 (IMDb)"
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Midnight Diner (Shinya Shokudo)",
+          "years": "2016-2019",
+          "genre": "Drama anthology",
+          "description": "A tiny diner open only at midnight; each episode centers on one customer's dish and story."
+        },
+        {
+          "title": "Attack on Titan (Shingeki no Kyojin)",
+          "years": "2013-2023",
+          "genre": "Animated action",
+          "description": "Global anime phenomenon based on Hajime Isayama's manga."
+        }
+      ],
+      "film_industry": {
+        "name": "Japanese cinema (incl. anime industry)",
+        "hub_city": "Tokyo",
+        "description": "One of the world's oldest and most influential film industries; Japan also dominates global anime production."
+      }
+    },
+    "Switzerland": {
+      "people": [
+        {
+          "name": "Roger Federer",
+          "profession": "Tennis player",
+          "category": "athletes",
+          "birth_date": "1981-08-08",
+          "short_bio": "Widely regarded as the greatest tennis player of all time.",
+          "achievements": "20 Grand Slam titles; 8 Wimbledon titles; 310 weeks as world No. 1",
+          "known_for": "Elegant play, 20 Grand Slams"
+        },
+        {
+          "name": "Henri Dunant",
+          "profession": "Humanitarian",
+          "category": "nobel laureates",
+          "birth_date": "1828-05-08",
+          "death_date": "1910-10-30",
+          "short_bio": "Founded the Red Cross after witnessing the Battle of Solferino.",
+          "achievements": "First Nobel Peace Prize (1901)",
+          "known_for": "International Red Cross and Red Crescent Movement"
+        },
+        {
+          "name": "Le Corbusier",
+          "profession": "Architect",
+          "category": "artists",
+          "birth_date": "1887-10-06",
+          "death_date": "1965-08-27",
+          "short_bio": "Pioneer of modern architecture; his buildings are UNESCO-listed.",
+          "known_for": "Villa Savoye, Chandigarh, Modulor system"
+        },
+        {
+          "name": "Jean-Jacques Rousseau",
+          "profession": "Philosopher",
+          "category": "philosophers",
+          "birth_date": "1712-06-28",
+          "death_date": "1778-07-02",
+          "short_bio": "Genevan philosopher of the Enlightenment whose work influenced the French Revolution.",
+          "known_for": "The Social Contract, Emile, Discourse on Inequality"
+        },
+        {
+          "name": "Carl Jung",
+          "profession": "Psychiatrist",
+          "category": "scientists",
+          "birth_date": "1875-07-26",
+          "death_date": "1961-06-06",
+          "short_bio": "Founded analytical psychology; introduced concepts of the collective unconscious and archetypes.",
+          "known_for": "Analytical psychology, archetypes"
+        },
+        {
+          "name": "Martina Hingis",
+          "profession": "Tennis player",
+          "category": "athletes",
+          "birth_date": "1980-09-30",
+          "short_bio": "Dominant player of the late 1990s; later a top doubles champion.",
+          "achievements": "5 Grand Slam singles titles; 13 Grand Slam doubles titles",
+          "known_for": "Youngest Grand Slam champion of the 20th century"
+        }
+      ],
+      "movies": [
+        {
+          "title": "My Life as a Zucchini (Ma Vie de Courgette)",
+          "release_year": 2016,
+          "genre": "Animated drama",
+          "director": "Claude Barras",
+          "actors": [
+            "Gaspard Schlatter (voice)",
+            "Sixtine Murat (voice)"
+          ],
+          "description": "Stop-motion film about a boy in a foster home; Swiss-French co-production.",
+          "awards": [
+            "Academy Award nominee (Best Animated Feature); Cesar for Best Animated Film"
+          ]
+        },
+        {
+          "title": "Late Bloomers (Die Herbstzeitlosen)",
+          "release_year": 2006,
+          "genre": "Comedy drama",
+          "director": "Bettina Oberli",
+          "actors": [
+            "Stephanie Glaser",
+            "Heidi Maria Gloessner"
+          ],
+          "description": "Elderly women form a cheerleading squad in a conservative village; biggest Swiss box-office hit of its year."
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "Helvetica (documentary)",
+          "years": "2007",
+          "genre": "Design documentary",
+          "description": "Gary Hustwit's design documentary on the iconic Swiss typeface."
+        }
+      ],
+      "film_industry": {
+        "name": "Swiss cinema",
+        "hub_city": "Zurich / Geneva",
+        "description": "Small but distinguished film scene known for documentaries and auteur films, with multiple Academy Award nominations for animated features."
+      }
+    },
+    "Brazil": {
+      "people": [
+        {
+          "name": "Pele",
+          "profession": "Footballer",
+          "category": "footballers",
+          "birth_date": "1940-10-23",
+          "death_date": "2022-12-29",
+          "short_bio": "Widely regarded as the greatest footballer of all time; global ambassador of the sport.",
+          "achievements": "3 FIFA World Cups (1958, 1962, 1970); 1,279 career goals by his count",
+          "known_for": "Santos FC, Brazil's 1970 World Cup team"
+        },
+        {
+          "name": "Ayrton Senna",
+          "profession": "Formula 1 driver",
+          "category": "athletes",
+          "birth_date": "1960-03-21",
+          "death_date": "1994-05-01",
+          "short_bio": "Three-time F1 world champion, revered as one of the greatest drivers ever.",
+          "achievements": "World Champion 1988, 1990, 1991; 41 Grand Prix wins",
+          "known_for": "McLaren-Honda era, Senna Foundation"
+        },
+        {
+          "name": "Oscar Niemeyer",
+          "profession": "Architect",
+          "category": "artists",
+          "birth_date": "1907-12-15",
+          "death_date": "2012-12-05",
+          "short_bio": "Key figure of modern architecture; designed much of Brasilia.",
+          "achievements": "Pritzker Prize 1988 (with Gordon Bunshaft); Pampulha, Brasilia civic buildings",
+          "known_for": "Brasilia, Museum of Contemporary Art in Niteroi"
+        },
+        {
+          "name": "Paulo Coelho",
+          "profession": "Novelist",
+          "category": "writers",
+          "birth_date": "1947-08-24",
+          "short_bio": "One of the best-selling authors in history.",
+          "known_for": "The Alchemist (65+ million copies)"
+        },
+        {
+          "name": "Gisele Bundchen",
+          "profession": "Model",
+          "category": "models",
+          "birth_date": "1980-07-20",
+          "short_bio": "One of the highest-paid and most influential models ever.",
+          "known_for": "Longest-running Victoria's Secret contract, environmental advocacy"
+        },
+        {
+          "name": "Jorge Amado",
+          "profession": "Novelist",
+          "category": "writers",
+          "birth_date": "1912-08-10",
+          "death_date": "2001-08-06",
+          "short_bio": "Chronicler of Bahia's people and culture; Brazil's most translated novelist.",
+          "known_for": "Dona Flor and Her Two Husbands, Gabriela, Clove and Cinnamon"
+        }
+      ],
+      "movies": [
+        {
+          "title": "Black Orpheus (Orfeu Negro)",
+          "release_year": 1959,
+          "genre": "Romantic fantasy",
+          "director": "Marcel Camus",
+          "actors": [
+            "Breno Mello",
+            "Marpessa Dawn"
+          ],
+          "description": "Orpheus myth set during Rio Carnival; introduced bossa nova to the world.",
+          "awards": [
+            "Palme d'Or, Cannes 1959; Academy Award for Best Foreign Language Film 1960"
+          ],
+          "rating": "7.4 (IMDb)"
+        },
+        {
+          "title": "Central Station (Central do Brasil)",
+          "release_year": 1998,
+          "genre": "Drama",
+          "director": "Walter Salles",
+          "actors": [
+            "Fernanda Montenegro",
+            "Vinicius de Oliveira"
+          ],
+          "description": "A cynical letter-writer escorts an orphaned boy across Brazil.",
+          "awards": [
+            "Golden Bear, Berlin 1998; Academy Award nominee (Best Actress and Best Foreign Language Film)"
+          ],
+          "rating": "8.0 (IMDb)"
+        },
+        {
+          "title": "City of God (Cidade de Deus)",
+          "release_year": 2002,
+          "genre": "Crime drama",
+          "director": "Fernando Meirelles, Katia Lund",
+          "actors": [
+            "Alexandre Rodrigues",
+            "Leandro Firmino",
+            "Phellipe Haagensen"
+          ],
+          "description": "Decades of violence in a Rio favela, told through a young photographer's eyes.",
+          "awards": [
+            "4 Academy Award nominations; Golden Globe nominee"
+          ],
+          "rating": "8.6 (IMDb)"
+        },
+        {
+          "title": "Elite Squad (Tropa de Elite)",
+          "release_year": 2007,
+          "genre": "Crime action",
+          "director": "Jose Padilha",
+          "actors": [
+            "Wagner Moura"
+          ],
+          "description": "BOPE police captain narrates operations in Rio's favelas; Golden Bear at Berlin.",
+          "awards": [
+            "Golden Bear, Berlin 2008"
+          ],
+          "rating": "8.0 (IMDb)"
+        }
+      ],
+      "tv_shows": [
+        {
+          "title": "3%",
+          "years": "2016-2020",
+          "genre": "Sci-fi thriller",
+          "description": "Netflix's first Brazilian original series; dystopian drama about a selective process."
+        },
+        {
+          "title": "Avenida Brasil",
+          "years": "2012",
+          "genre": "Telenovela",
+          "description": "Globo telenovela exported to 100+ countries, including major US Hispanic-market success."
+        }
+      ],
+      "film_industry": {
+        "name": "Brazilian cinema",
+        "hub_city": "Rio de Janeiro / Sao Paulo",
+        "description": "Latin America's largest film industry, with a strong festival tradition (Cinema Novo movement, Berlin Golden Bear winners) and growing streaming originals."
+      }
+    }
+  }
+}

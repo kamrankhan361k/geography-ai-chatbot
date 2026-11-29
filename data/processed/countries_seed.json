@@ -1,0 +1,1208 @@
+{
+  "_note": "Phase 2 seed dataset for development. Every statistic carries a reference year and source. Values marked approximate in 'note' fields should be re-verified via the ingestion pipeline before production use. Extend this file or add new sources - the loader is repeatable.",
+  "sources": [
+    {
+      "name": "CIA World Factbook",
+      "url": "https://www.cia.gov/the-world-factbook/",
+      "tier": "government"
+    },
+    {
+      "name": "United Nations Population Division",
+      "url": "https://population.un.org/",
+      "tier": "international organization"
+    },
+    {
+      "name": "World Bank Open Data",
+      "url": "https://data.worldbank.org/",
+      "tier": "international organization"
+    },
+    {
+      "name": "Pakistan Bureau of Statistics",
+      "url": "https://www.pbs.gov.pk/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "Turkish Statistical Institute (TUIK)",
+      "url": "https://www.tuik.gov.tr/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "National Bureau of Statistics of China",
+      "url": "https://www.stats.gov.cn/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "Census of India",
+      "url": "https://censusindia.gov.in/",
+      "tier": "government"
+    },
+    {
+      "name": "DESTATIS (Germany)",
+      "url": "https://www.destatis.de/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "Statistics Bureau of Japan",
+      "url": "https://www.stat.go.jp/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "Swiss Federal Statistical Office",
+      "url": "https://www.bfs.admin.ch/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "IBGE (Brazil)",
+      "url": "https://www.ibge.gov.br/",
+      "tier": "statistical office"
+    },
+    {
+      "name": "Koppen-Geiger climate classification",
+      "url": "https://en.wikipedia.org/wiki/Koppen_climate_classification",
+      "tier": "reference dataset"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Pakistan",
+      "official_name": "Islamic Republic of Pakistan",
+      "iso_alpha2": "PK",
+      "iso_alpha3": "PAK",
+      "numeric_code": "586",
+      "capital": "Islamabad",
+      "continent": "Asia",
+      "region": "South Asia",
+      "subregion": "Southern Asia",
+      "latitude": 30.3753,
+      "longitude": 69.3451,
+      "timezones": [
+        "UTC+05:00"
+      ],
+      "internet_domain": ".pk",
+      "calling_code": "+92",
+      "flag_url": "https://flagcdn.com/w320/pk.png",
+      "area_km2": 881913,
+      "land_area_km2": 856690,
+      "water_area_km2": 25220,
+      "coastline_km": 1046,
+      "highest_elevation_m": 8611,
+      "lowest_elevation_m": 0,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "K2",
+          "elevation_m": 8611,
+          "mountain_range": "Karakoram",
+          "is_highest": true
+        },
+        {
+          "name": "Nanga Parbat",
+          "elevation_m": 8126,
+          "mountain_range": "Himalayas",
+          "is_highest": false
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Indus",
+          "length_km": 3180,
+          "note": "approximate total length"
+        },
+        {
+          "name": "Chenab",
+          "length_km": 960,
+          "note": "approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Keenjhar Lake",
+          "area_km2": 131,
+          "note": "approximate"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Punjab",
+          "region_type": "province",
+          "capital": "Lahore"
+        },
+        {
+          "name": "Sindh",
+          "region_type": "province",
+          "capital": "Karachi"
+        },
+        {
+          "name": "Khyber Pakhtunkhwa",
+          "region_type": "province",
+          "capital": "Peshawar"
+        },
+        {
+          "name": "Balochistan",
+          "region_type": "province",
+          "capital": "Quetta"
+        },
+        {
+          "name": "Gilgit-Baltistan",
+          "region_type": "administrative territory",
+          "capital": "Gilgit"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 241499431,
+        "density": 274,
+        "growth_rate": 1.5,
+        "birth_rate": 26.8,
+        "death_rate": 6.6,
+        "fertility_rate": 3.3,
+        "median_age": 20.6,
+        "life_expectancy": 66.4,
+        "male_life_expectancy": 65.2,
+        "female_life_expectancy": 67.7,
+        "urban_pct": 38.4,
+        "rural_pct": 61.6,
+        "literacy_rate": 58.0,
+        "male_literacy": 69.3,
+        "female_literacy": 46.5,
+        "largest_city": "Karachi",
+        "source": "Pakistan Bureau of Statistics",
+        "note": "Digital Census 2023; literacy from Pakistan Social & Living Standards Measurement survey (2019-20), approximate"
+      },
+      "languages": [
+        {
+          "name": "Urdu",
+          "category": "official",
+          "percent_speakers": 7.1
+        },
+        {
+          "name": "English",
+          "category": "official"
+        },
+        {
+          "name": "Punjabi",
+          "category": "major",
+          "percent_speakers": 38.8
+        },
+        {
+          "name": "Pashto",
+          "category": "major",
+          "percent_speakers": 18.2
+        },
+        {
+          "name": "Sindhi",
+          "category": "major",
+          "percent_speakers": 14.6
+        },
+        {
+          "name": "Balochi",
+          "category": "other"
+        }
+      ],
+      "climate": {
+        "classification": "BWh / BSh (arid and semi-arid)",
+        "avg_annual_temp_c": 24.0,
+        "avg_summer_temp_c": 36.0,
+        "avg_winter_temp_c": 10.0,
+        "avg_annual_rainfall_mm": 300,
+        "rainy_season": "July-September (monsoon)",
+        "dry_season": "October-June",
+        "hottest_region": "Sindh and Punjab plains",
+        "coldest_region": "northern mountain areas",
+        "wettest_region": "northeast Punjab",
+        "driest_region": "Balochistan and Thar Desert",
+        "snowfall": "Heavy in northern mountains (Hindu Kush, Karakoram, Himalayas)",
+        "natural_hazards": [
+          "earthquakes",
+          "floods",
+          "droughts",
+          "heatwaves"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "national averages are coarse; climate varies sharply by region and elevation"
+      }
+    },
+    {
+      "name": "Turkey",
+      "official_name": "Republic of Turkey",
+      "iso_alpha2": "TR",
+      "iso_alpha3": "TUR",
+      "numeric_code": "792",
+      "capital": "Ankara",
+      "continent": "Asia",
+      "region": "Western Asia",
+      "subregion": "Anatolia",
+      "latitude": 38.9637,
+      "longitude": 35.2433,
+      "timezones": [
+        "UTC+03:00"
+      ],
+      "internet_domain": ".tr",
+      "calling_code": "+90",
+      "flag_url": "https://flagcdn.com/w320/tr.png",
+      "area_km2": 783562,
+      "land_area_km2": 769632,
+      "water_area_km2": 13930,
+      "coastline_km": 7200,
+      "highest_elevation_m": 5137,
+      "lowest_elevation_m": -2,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Mount Ararat",
+          "elevation_m": 5137,
+          "mountain_range": "Armenian Highlands",
+          "is_highest": true
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Kizilirmak",
+          "length_km": 1355,
+          "note": "longest river entirely in Turkey, approximate"
+        },
+        {
+          "name": "Euphrates",
+          "length_km": 2800,
+          "note": "shared with Syria and Iraq; approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Lake Van",
+          "area_km2": 3755,
+          "note": "largest lake in Turkey"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Istanbul",
+          "region_type": "province",
+          "capital": "Istanbul"
+        },
+        {
+          "name": "Ankara",
+          "region_type": "province",
+          "capital": "Ankara"
+        },
+        {
+          "name": "Izmir",
+          "region_type": "province",
+          "capital": "Izmir"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 85279553,
+        "density": 109,
+        "growth_rate": 0.4,
+        "birth_rate": 12.8,
+        "death_rate": 6.7,
+        "fertility_rate": 1.5,
+        "median_age": 34.5,
+        "life_expectancy": 76.6,
+        "male_life_expectancy": 74.0,
+        "female_life_expectancy": 79.2,
+        "urban_pct": 77.0,
+        "rural_pct": 23.0,
+        "literacy_rate": 96.7,
+        "male_literacy": 98.4,
+        "female_literacy": 95.1,
+        "largest_city": "Istanbul",
+        "source": "Turkish Statistical Institute (TUIK)",
+        "note": "population as of 2023 address-based registration; literacy from TUIK literacy survey, approximate"
+      },
+      "languages": [
+        {
+          "name": "Turkish",
+          "category": "official",
+          "percent_speakers": 85.0
+        },
+        {
+          "name": "Kurdish",
+          "category": "other",
+          "percent_speakers": 12.0
+        }
+      ],
+      "climate": {
+        "classification": "Csa / Csb / BSk (Mediterranean and semi-arid continental)",
+        "avg_annual_temp_c": 14.0,
+        "avg_summer_temp_c": 28.0,
+        "avg_winter_temp_c": 2.0,
+        "avg_annual_rainfall_mm": 593,
+        "rainy_season": "October-April (west and north)",
+        "dry_season": "May-September",
+        "hottest_region": "southeast Anatolia",
+        "coldest_region": "eastern Anatolia highlands",
+        "wettest_region": "eastern Black Sea coast",
+        "driest_region": "central Anatolia and southeast",
+        "snowfall": "Common on the Anatolian plateau in winter",
+        "natural_hazards": [
+          "earthquakes"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "average temperatures vary strongly between coastal and continental regions"
+      }
+    },
+    {
+      "name": "China",
+      "official_name": "People's Republic of China",
+      "iso_alpha2": "CN",
+      "iso_alpha3": "CHN",
+      "numeric_code": "156",
+      "capital": "Beijing",
+      "continent": "Asia",
+      "region": "East Asia",
+      "subregion": "Eastern Asia",
+      "latitude": 35.8617,
+      "longitude": 104.1954,
+      "timezones": [
+        "UTC+08:00"
+      ],
+      "internet_domain": ".cn",
+      "calling_code": "+86",
+      "flag_url": "https://flagcdn.com/w320/cn.png",
+      "area_km2": 9596960,
+      "land_area_km2": 9424700,
+      "water_area_km2": 172600,
+      "coastline_km": 14500,
+      "highest_elevation_m": 8849,
+      "lowest_elevation_m": -154,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Mount Everest (Qomolangma)",
+          "elevation_m": 8849,
+          "mountain_range": "Himalayas",
+          "is_highest": true
+        },
+        {
+          "name": "K2",
+          "elevation_m": 8611,
+          "mountain_range": "Karakoram",
+          "is_highest": false
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Yangtze (Chang Jiang)",
+          "length_km": 6300,
+          "note": "approximate"
+        },
+        {
+          "name": "Yellow River (Huang He)",
+          "length_km": 5464,
+          "note": "approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Qinghai Lake",
+          "area_km2": 4543,
+          "note": "largest lake in China"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Guangdong",
+          "region_type": "province",
+          "capital": "Guangzhou"
+        },
+        {
+          "name": "Sichuan",
+          "region_type": "province",
+          "capital": "Chengdu"
+        },
+        {
+          "name": "Xinjiang",
+          "region_type": "autonomous region",
+          "capital": "Urumqi"
+        },
+        {
+          "name": "Tibet",
+          "region_type": "autonomous region",
+          "capital": "Lhasa"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 1409670000,
+        "density": 147,
+        "growth_rate": -0.1,
+        "birth_rate": 6.4,
+        "death_rate": 7.9,
+        "fertility_rate": 1.0,
+        "median_age": 39.6,
+        "life_expectancy": 78.2,
+        "male_life_expectancy": 75.6,
+        "female_life_expectancy": 81.0,
+        "urban_pct": 66.2,
+        "rural_pct": 33.8,
+        "literacy_rate": 97.2,
+        "male_literacy": 98.6,
+        "female_literacy": 95.9,
+        "largest_city": "Shanghai",
+        "source": "National Bureau of Statistics of China",
+        "note": "2023 national estimate; literacy from 2020 census"
+      },
+      "languages": [
+        {
+          "name": "Mandarin Chinese",
+          "category": "official",
+          "percent_speakers": 65.0
+        },
+        {
+          "name": "Cantonese",
+          "category": "regional"
+        },
+        {
+          "name": "Uyghur",
+          "category": "regional"
+        },
+        {
+          "name": "Tibetan",
+          "category": "regional"
+        }
+      ],
+      "climate": {
+        "classification": "varied: Cwa, Dwa, BSk, ET (monsoon to alpine)",
+        "avg_annual_temp_c": 10.0,
+        "avg_summer_temp_c": 26.0,
+        "avg_winter_temp_c": -6.0,
+        "avg_annual_rainfall_mm": 650,
+        "rainy_season": "June-August (east monsoon)",
+        "dry_season": "winter in north; varies regionally",
+        "hottest_region": "Turpan Depression",
+        "coldest_region": "northeast and Tibetan Plateau",
+        "wettest_region": "southeast coast",
+        "driest_region": "northwest deserts",
+        "snowfall": "Regular in north and on high plateaus",
+        "natural_hazards": [
+          "earthquakes",
+          "floods",
+          "droughts",
+          "typhoons"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "extremely diverse; national averages are indicative only"
+      }
+    },
+    {
+      "name": "India",
+      "official_name": "Republic of India",
+      "iso_alpha2": "IN",
+      "iso_alpha3": "IND",
+      "numeric_code": "356",
+      "capital": "New Delhi",
+      "continent": "Asia",
+      "region": "South Asia",
+      "subregion": "Southern Asia",
+      "latitude": 20.5937,
+      "longitude": 78.9629,
+      "timezones": [
+        "UTC+05:30"
+      ],
+      "internet_domain": ".in",
+      "calling_code": "+91",
+      "flag_url": "https://flagcdn.com/w320/in.png",
+      "area_km2": 3287263,
+      "land_area_km2": 2973190,
+      "water_area_km2": 314070,
+      "coastline_km": 7000,
+      "highest_elevation_m": 8586,
+      "lowest_elevation_m": -2,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Kangchenjunga",
+          "elevation_m": 8586,
+          "mountain_range": "Himalayas",
+          "is_highest": true
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Ganges (Ganga)",
+          "length_km": 2525,
+          "note": "approximate"
+        },
+        {
+          "name": "Godavari",
+          "length_km": 1465,
+          "note": "approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Chilika Lake",
+          "area_km2": 1100,
+          "note": "lagoon, approximate"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Maharashtra",
+          "region_type": "state",
+          "capital": "Mumbai"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "region_type": "state",
+          "capital": "Lucknow"
+        },
+        {
+          "name": "West Bengal",
+          "region_type": "state",
+          "capital": "Kolkata"
+        },
+        {
+          "name": "Tamil Nadu",
+          "region_type": "state",
+          "capital": "Chennai"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 1428627663,
+        "density": 435,
+        "growth_rate": 0.8,
+        "birth_rate": 16.0,
+        "death_rate": 6.9,
+        "fertility_rate": 2.0,
+        "median_age": 28.2,
+        "life_expectancy": 67.7,
+        "male_life_expectancy": 65.6,
+        "female_life_expectancy": 69.9,
+        "urban_pct": 36.4,
+        "rural_pct": 63.6,
+        "literacy_rate": 74.4,
+        "male_literacy": 82.1,
+        "female_literacy": 65.5,
+        "largest_city": "Mumbai",
+        "source": "United Nations Population Division",
+        "note": "UN World Population Prospects 2023; literacy from Census of India 2011 (most recent full census)"
+      },
+      "languages": [
+        {
+          "name": "Hindi",
+          "category": "official",
+          "percent_speakers": 44.0
+        },
+        {
+          "name": "English",
+          "category": "official"
+        },
+        {
+          "name": "Bengali",
+          "category": "scheduled",
+          "percent_speakers": 8.0
+        },
+        {
+          "name": "Tamil",
+          "category": "scheduled"
+        }
+      ],
+      "climate": {
+        "classification": "BSh / Cwa / Am (tropical monsoon dominant)",
+        "avg_annual_temp_c": 25.0,
+        "avg_summer_temp_c": 33.0,
+        "avg_winter_temp_c": 15.0,
+        "avg_annual_rainfall_mm": 1200,
+        "rainy_season": "June-September (southwest monsoon)",
+        "dry_season": "October-May (regional variation)",
+        "hottest_region": "Thar Desert region (Rajasthan)",
+        "coldest_region": "Ladakh and Himalayan north",
+        "wettest_region": "Northeast (Mawsynram, Meghalaya)",
+        "driest_region": "Thar Desert",
+        "snowfall": "Heavy in the Himalayas; rare elsewhere",
+        "natural_hazards": [
+          "floods",
+          "droughts",
+          "cyclones",
+          "heatwaves",
+          "earthquakes"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "monsoon timing and intensity vary regionally"
+      }
+    },
+    {
+      "name": "Germany",
+      "official_name": "Federal Republic of Germany",
+      "iso_alpha2": "DE",
+      "iso_alpha3": "DEU",
+      "numeric_code": "276",
+      "capital": "Berlin",
+      "continent": "Europe",
+      "region": "Western Europe",
+      "subregion": "Central Europe",
+      "latitude": 51.1657,
+      "longitude": 10.4515,
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "internet_domain": ".de",
+      "calling_code": "+49",
+      "flag_url": "https://flagcdn.com/w320/de.png",
+      "area_km2": 357022,
+      "land_area_km2": 348672,
+      "water_area_km2": 8350,
+      "coastline_km": 2389,
+      "highest_elevation_m": 2962,
+      "lowest_elevation_m": -3.5,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Zugspitze",
+          "elevation_m": 2962,
+          "mountain_range": "Wetterstein (Alps)",
+          "is_highest": true
+        },
+        {
+          "name": "Feldberg",
+          "elevation_m": 1493,
+          "mountain_range": "Black Forest",
+          "is_highest": false
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Rhine",
+          "length_km": 1230,
+          "note": "shared with Switzerland, France, Netherlands; approximate"
+        },
+        {
+          "name": "Elbe",
+          "length_km": 1094,
+          "note": "shared with Czechia; approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Lake Constance (Bodensee)",
+          "area_km2": 536,
+          "note": "shared with Switzerland and Austria"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Bavaria",
+          "region_type": "state",
+          "capital": "Munich"
+        },
+        {
+          "name": "North Rhine-Westphalia",
+          "region_type": "state",
+          "capital": "Dusseldorf"
+        },
+        {
+          "name": "Baden-Wurttemberg",
+          "region_type": "state",
+          "capital": "Stuttgart"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 84695226,
+        "density": 237,
+        "growth_rate": 0.3,
+        "birth_rate": 8.4,
+        "death_rate": 11.6,
+        "fertility_rate": 1.4,
+        "median_age": 44.8,
+        "life_expectancy": 81.2,
+        "male_life_expectancy": 78.8,
+        "female_life_expectancy": 83.6,
+        "urban_pct": 77.8,
+        "rural_pct": 22.2,
+        "literacy_rate": null,
+        "male_literacy": null,
+        "female_literacy": null,
+        "largest_city": "Berlin",
+        "source": "DESTATIS (Germany)",
+        "note": "literacy not measured in German censuses; effectively universal - value intentionally left null"
+      },
+      "languages": [
+        {
+          "name": "German",
+          "category": "official",
+          "percent_speakers": 90.0
+        },
+        {
+          "name": "Turkish",
+          "category": "other"
+        }
+      ],
+      "climate": {
+        "classification": "Cfb (temperate oceanic)",
+        "avg_annual_temp_c": 9.5,
+        "avg_summer_temp_c": 19.0,
+        "avg_winter_temp_c": 1.0,
+        "avg_annual_rainfall_mm": 700,
+        "rainy_season": "year-round, peak in summer (convective)",
+        "dry_season": "February-April relatively drier",
+        "hottest_region": "Upper Rhine valley",
+        "coldest_region": "Bavarian Alps and uplands",
+        "wettest_region": "southern uplands (Black Forest)",
+        "driest_region": "eastern lowlands",
+        "snowfall": "Regular in winter, especially in uplands and Alps",
+        "natural_hazards": [
+          "floods",
+          "storms"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "mild winters, cool summers; regional variation moderate"
+      }
+    },
+    {
+      "name": "Japan",
+      "official_name": "Japan",
+      "iso_alpha2": "JP",
+      "iso_alpha3": "JPN",
+      "numeric_code": "392",
+      "capital": "Tokyo",
+      "continent": "Asia",
+      "region": "East Asia",
+      "subregion": "Eastern Asia",
+      "latitude": 36.2048,
+      "longitude": 138.2529,
+      "timezones": [
+        "UTC+09:00"
+      ],
+      "internet_domain": ".jp",
+      "calling_code": "+81",
+      "flag_url": "https://flagcdn.com/w320/jp.png",
+      "area_km2": 377975,
+      "land_area_km2": 364545,
+      "water_area_km2": 13430,
+      "coastline_km": 29751,
+      "highest_elevation_m": 3776,
+      "lowest_elevation_m": -4,
+      "landlocked": false,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Mount Fuji",
+          "elevation_m": 3776,
+          "mountain_range": "volcanic peak",
+          "is_highest": true
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Shinano",
+          "length_km": 367,
+          "note": "longest river in Japan"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Lake Biwa",
+          "area_km2": 670,
+          "note": "largest lake in Japan"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Tokyo",
+          "region_type": "metropolis",
+          "capital": "Tokyo"
+        },
+        {
+          "name": "Osaka",
+          "region_type": "prefecture",
+          "capital": "Osaka"
+        },
+        {
+          "name": "Hokkaido",
+          "region_type": "prefecture",
+          "capital": "Sapporo"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 124516650,
+        "density": 335,
+        "growth_rate": -0.5,
+        "birth_rate": 6.3,
+        "death_rate": 12.7,
+        "fertility_rate": 1.2,
+        "median_age": 48.9,
+        "life_expectancy": 84.8,
+        "male_life_expectancy": 81.5,
+        "female_life_expectancy": 88.1,
+        "urban_pct": 92.0,
+        "rural_pct": 8.0,
+        "literacy_rate": null,
+        "male_literacy": null,
+        "female_literacy": null,
+        "largest_city": "Tokyo",
+        "source": "Statistics Bureau of Japan",
+        "note": "population estimate 2023; literacy not measured - value intentionally left null"
+      },
+      "languages": [
+        {
+          "name": "Japanese",
+          "category": "official",
+          "percent_speakers": 99.0
+        }
+      ],
+      "climate": {
+        "classification": "Cfa / Dfb (humid subtropical to humid continental)",
+        "avg_annual_temp_c": 15.0,
+        "avg_summer_temp_c": 26.0,
+        "avg_winter_temp_c": 4.0,
+        "avg_annual_rainfall_mm": 1668,
+        "rainy_season": "June-July (tsuyu plum rains)",
+        "dry_season": "winter (Pacific side)",
+        "hottest_region": "inland basins (Kanto)",
+        "coldest_region": "Hokkaido highlands",
+        "wettest_region": "Sea of Japan coast and southern islands",
+        "driest_region": "Pacific side of Hokkaido",
+        "snowfall": "Heavy on the Sea of Japan side; light on the Pacific side",
+        "natural_hazards": [
+          "earthquakes",
+          "typhoons",
+          "tsunamis",
+          "volcanic eruptions"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "Pacific side dry winters; Sea of Japan side heavy snow"
+      }
+    },
+    {
+      "name": "Switzerland",
+      "official_name": "Swiss Confederation",
+      "iso_alpha2": "CH",
+      "iso_alpha3": "CHE",
+      "numeric_code": "756",
+      "capital": "Bern",
+      "continent": "Europe",
+      "region": "Western Europe",
+      "subregion": "Central Europe",
+      "latitude": 46.8182,
+      "longitude": 8.2275,
+      "timezones": [
+        "UTC+01:00"
+      ],
+      "internet_domain": ".ch",
+      "calling_code": "+41",
+      "flag_url": "https://flagcdn.com/w320/ch.png",
+      "area_km2": 41285,
+      "land_area_km2": 39516,
+      "water_area_km2": 1769,
+      "coastline_km": 0,
+      "highest_elevation_m": 4634,
+      "lowest_elevation_m": 195,
+      "landlocked": true,
+      "equator_crossed": false,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Dufourspitze",
+          "elevation_m": 4634,
+          "mountain_range": "Pennine Alps",
+          "is_highest": true
+        },
+        {
+          "name": "Matterhorn",
+          "elevation_m": 4478,
+          "mountain_range": "Pennine Alps",
+          "is_highest": false
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Rhine",
+          "length_km": 1230,
+          "note": "shared with Germany, France, Netherlands; approximate"
+        },
+        {
+          "name": "Aare",
+          "length_km": 288,
+          "note": "longest river entirely in Switzerland"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Lake Geneva",
+          "area_km2": 580,
+          "note": "shared with France"
+        },
+        {
+          "name": "Lake Neuchatel",
+          "area_km2": 218,
+          "note": "largest lake entirely in Switzerland"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Zurich",
+          "region_type": "canton",
+          "capital": "Zurich"
+        },
+        {
+          "name": "Bern",
+          "region_type": "canton",
+          "capital": "Bern"
+        },
+        {
+          "name": "Geneva",
+          "region_type": "canton",
+          "capital": "Geneva"
+        },
+        {
+          "name": "Valais",
+          "region_type": "canton",
+          "capital": "Sion"
+        }
+      ],
+      "population": {
+        "year": 2023,
+        "total": 8850000,
+        "density": 219,
+        "growth_rate": 0.8,
+        "birth_rate": 9.0,
+        "death_rate": 8.3,
+        "fertility_rate": 1.4,
+        "median_age": 43.1,
+        "life_expectancy": 84.2,
+        "male_life_expectancy": 82.4,
+        "female_life_expectancy": 86.0,
+        "urban_pct": 74.0,
+        "rural_pct": 26.0,
+        "literacy_rate": null,
+        "male_literacy": null,
+        "female_literacy": null,
+        "largest_city": "Zurich",
+        "source": "Swiss Federal Statistical Office",
+        "note": "population rounded to nearest 100k (2023); literacy not measured - value intentionally left null"
+      },
+      "languages": [
+        {
+          "name": "German",
+          "category": "official",
+          "percent_speakers": 62.0
+        },
+        {
+          "name": "French",
+          "category": "official",
+          "percent_speakers": 23.0
+        },
+        {
+          "name": "Italian",
+          "category": "official",
+          "percent_speakers": 8.0
+        },
+        {
+          "name": "Romansh",
+          "category": "official",
+          "percent_speakers": 0.5
+        }
+      ],
+      "climate": {
+        "classification": "Cfb / Dfb (temperate oceanic to continental)",
+        "avg_annual_temp_c": 8.0,
+        "avg_summer_temp_c": 18.0,
+        "avg_winter_temp_c": -2.0,
+        "avg_annual_rainfall_mm": 1500,
+        "rainy_season": "year-round",
+        "dry_season": "winter in some valleys",
+        "hottest_region": "Ticino",
+        "coldest_region": "high Alpine valleys",
+        "wettest_region": "Ticino and southern slopes",
+        "driest_region": "Valais inner-alpine valleys",
+        "snowfall": "Heavy and reliable at altitude; lowland snowfall variable",
+        "natural_hazards": [
+          "avalanches",
+          "floods",
+          "landslides"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "strong north-south contrast; fohn winds affect climate"
+      }
+    },
+    {
+      "name": "Brazil",
+      "official_name": "Federative Republic of Brazil",
+      "iso_alpha2": "BR",
+      "iso_alpha3": "BRA",
+      "numeric_code": "076",
+      "capital": "Brasilia",
+      "continent": "South America",
+      "region": "South America",
+      "subregion": "South America",
+      "latitude": -14.235,
+      "longitude": -51.9253,
+      "timezones": [
+        "UTC-05:00",
+        "UTC-04:00",
+        "UTC-03:00",
+        "UTC-02:00"
+      ],
+      "internet_domain": ".br",
+      "calling_code": "+55",
+      "flag_url": "https://flagcdn.com/w320/br.png",
+      "area_km2": 8515767,
+      "land_area_km2": 8358140,
+      "water_area_km2": 157630,
+      "coastline_km": 7491,
+      "highest_elevation_m": 2995,
+      "lowest_elevation_m": 0,
+      "landlocked": false,
+      "equator_crossed": true,
+      "geo_source": "CIA World Factbook",
+      "geo_reference_year": 2023,
+      "mountains": [
+        {
+          "name": "Pico da Neblina",
+          "elevation_m": 2995,
+          "mountain_range": "Guiana Highlands",
+          "is_highest": true
+        }
+      ],
+      "rivers": [
+        {
+          "name": "Amazon",
+          "length_km": 6400,
+          "note": "length disputed (6400-7080 km); approximate"
+        },
+        {
+          "name": "Parana",
+          "length_km": 4880,
+          "note": "shared with Paraguay and Argentina; approximate"
+        }
+      ],
+      "lakes": [
+        {
+          "name": "Lagoa dos Patos",
+          "area_km2": 10100,
+          "note": "coastal lagoon, approximate"
+        }
+      ],
+      "regions": [
+        {
+          "name": "Sao Paulo",
+          "region_type": "state",
+          "capital": "Sao Paulo"
+        },
+        {
+          "name": "Rio de Janeiro",
+          "region_type": "state",
+          "capital": "Rio de Janeiro"
+        },
+        {
+          "name": "Minas Gerais",
+          "region_type": "state",
+          "capital": "Belo Horizonte"
+        },
+        {
+          "name": "Amazonas",
+          "region_type": "state",
+          "capital": "Manaus"
+        }
+      ],
+      "population": {
+        "year": 2022,
+        "total": 203080756,
+        "density": 24,
+        "growth_rate": 0.5,
+        "birth_rate": 13.0,
+        "death_rate": 8.2,
+        "fertility_rate": 1.6,
+        "median_age": 35.4,
+        "life_expectancy": 75.4,
+        "male_life_expectancy": 72.2,
+        "female_life_expectancy": 78.8,
+        "urban_pct": 87.6,
+        "rural_pct": 12.4,
+        "literacy_rate": 93.2,
+        "male_literacy": 93.0,
+        "female_literacy": 93.4,
+        "largest_city": "Sao Paulo",
+        "source": "IBGE (Brazil)",
+        "note": "2022 Census; literacy from PNAD survey, approximate"
+      },
+      "languages": [
+        {
+          "name": "Portuguese",
+          "category": "official",
+          "percent_speakers": 98.0
+        }
+      ],
+      "climate": {
+        "classification": "Af / Am / Aw (tropical dominant)",
+        "avg_annual_temp_c": 25.0,
+        "avg_summer_temp_c": 28.0,
+        "avg_winter_temp_c": 20.0,
+        "avg_annual_rainfall_mm": 1761,
+        "rainy_season": "October-April (Amazon and central-west)",
+        "dry_season": "May-September (Amazon); varies in northeast",
+        "hottest_region": "northeast interior (sertao)",
+        "coldest_region": "southern highlands (frost possible)",
+        "wettest_region": "Amazon basin",
+        "driest_region": "northeast sertao",
+        "snowfall": "Rare; occasional in the highest southern mountains",
+        "natural_hazards": [
+          "floods",
+          "droughts",
+          "landslides"
+        ],
+        "source": "Koppen-Geiger climate classification",
+        "reference_year": 2023,
+        "notes": "crossed by the Equator; tropical climate dominant"
+      }
+    }
+  ],
+  "borders": [
+    {
+      "country": "Pakistan",
+      "neighbor": "China",
+      "border_length_km": 523,
+      "note": "approximate; partially undemarcated"
+    },
+    {
+      "country": "Pakistan",
+      "neighbor": "India",
+      "border_length_km": 3190,
+      "note": "approximate; includes Line of Control"
+    },
+    {
+      "country": "China",
+      "neighbor": "India",
+      "border_length_km": 3488,
+      "note": "approximate; disputed"
+    },
+    {
+      "country": "Germany",
+      "neighbor": "Switzerland",
+      "border_length_km": 334,
+      "note": "approximate"
+    }
+  ]
+}

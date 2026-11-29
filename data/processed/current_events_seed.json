@@ -1,0 +1,104 @@
+{
+  "_note": "DEMONSTRATION DATASET of real, verifiable events from 2024, included to exercise the current-events pipeline end-to-end. For production, replace/extend via the live news adapter (see TODO in ingest_current_events.py). Every record carries event date, publication date, source and retrieval date.",
+  "events": [
+    {
+      "country": "Pakistan",
+      "title": "General elections held",
+      "event_date": "2024-02-08",
+      "published_date": "2024-02-08",
+      "category": "elections",
+      "description": "Pakistan held general elections for the National Assembly and provincial assemblies; independent candidates backed by PTI won the most seats.",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Pakistan",
+      "title": "Shehbaz Sharif sworn in as Prime Minister",
+      "event_date": "2024-03-04",
+      "published_date": "2024-03-04",
+      "category": "government actions",
+      "description": "Shehbaz Sharif began his second term as Prime Minister after a coalition agreement between PML-N and PPP.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Pakistan",
+      "title": "IMF Executive Board approves new Extended Fund Facility",
+      "event_date": "2024-07-12",
+      "published_date": "2024-07-12",
+      "category": "economy",
+      "description": "The IMF approved a 37-month, about USD 7 billion Extended Fund Facility arrangement for Pakistan following staff-level agreement in July 2024.",
+      "source_name": "IMF",
+      "source_url": "https://www.imf.org/en/News/Articles",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Turkey",
+      "title": "Local elections: opposition CHP wins major cities",
+      "event_date": "2024-03-31",
+      "published_date": "2024-03-31",
+      "category": "elections",
+      "description": "In nationwide local elections, the opposition Republican People's Party (CHP) retained Istanbul and Ankara and won several other major municipalities.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.com/news",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "India",
+      "title": "General elections conclude; BJP-led NDA forms government",
+      "event_date": "2024-06-09",
+      "published_date": "2024-06-09",
+      "category": "elections",
+      "description": "After seven-phase elections (April 19 - June 1), Narendra Modi was sworn in for a third term leading an NDA coalition government.",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "China",
+      "title": "Chang'e-6 returns first far-side lunar samples",
+      "event_date": "2024-06-25",
+      "published_date": "2024-06-25",
+      "category": "science",
+      "description": "China's Chang'e-6 mission returned about 1.9 kg of samples from the far side of the Moon, a world first.",
+      "source_name": "Xinhua",
+      "source_url": "https://english.news.cn/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Germany",
+      "title": "Euro 2024 hosted across ten German cities",
+      "event_date": "2024-07-14",
+      "published_date": "2024-07-14",
+      "category": "sports",
+      "description": "Germany hosted the UEFA European Championship; Spain won the final in Berlin.",
+      "source_name": "UEFA",
+      "source_url": "https://www.uefa.com/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Japan",
+      "title": "Noto Peninsula earthquake",
+      "event_date": "2024-01-01",
+      "published_date": "2024-01-01",
+      "category": "natural disasters",
+      "description": "A magnitude 7.6 earthquake struck the Noto Peninsula in Ishikawa Prefecture, causing widespread damage and loss of life.",
+      "source_name": "Japan Meteorological Agency",
+      "source_url": "https://www.jma.go.jp/",
+      "retrieved_date": "2026-10-26"
+    },
+    {
+      "country": "Brazil",
+      "title": "Rio Grande do Sul floods",
+      "event_date": "2024-05-05",
+      "published_date": "2024-05-05",
+      "category": "natural disasters",
+      "description": "Catastrophic flooding in Rio Grande do Sul affected over two million people and inundated large parts of Porto Alegre.",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/",
+      "retrieved_date": "2026-10-26"
+    }
+  ]
+}
