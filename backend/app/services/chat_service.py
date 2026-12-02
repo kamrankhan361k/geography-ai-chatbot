@@ -91,7 +91,7 @@ class ChatService:
                     answer="Which country do you want recent events for?",
                     intent=Intent.CURRENT_EVENTS,
                 )
-            return self._current_events(a)
+            return self._current_events(analysis)
         if analysis.intent == Intent.COUNTRY_COMPARISON:
             return self._comparison(analysis, context_pair)
         if analysis.intent == Intent.GEOGRAPHIC_RELATIONSHIP and analysis.relation_type:

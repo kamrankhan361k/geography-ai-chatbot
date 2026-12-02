@@ -1,0 +1,6 @@
+2026-12-01 20:32:54,094 | INFO | app.main | Application startup complete.
+2026-12-01 20:34:15,448 | INFO | app.main | Application shutdown.
+2026-12-01 20:34:29,440 | INFO | app.main | Application startup complete.
+2026-12-01 20:35:51,064 | INFO | app.main | Application shutdown.
+2026-12-01 20:36:00,461 | INFO | app.main | Application startup complete.
+2026-12-01 20:38:06,552 | INFO | app.api.v1.chat | chat | session=default | intent=POPULATION | country=Pakistan

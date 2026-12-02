@@ -36,6 +36,7 @@ CURRENCY_FIELDS = [
     "exchange_rate_date", "historical_note", "notes",
 ]
 NETWORK_FIELDS = ["total_length_km", "high_speed_km", "main_systems", "metro_systems", "note", "reference_year"]
+ROAD_FIELDS = ["total_length_km", "note", "reference_year"]
 
 
 def load_sources(db, dataset: dict) -> dict:
@@ -129,7 +130,7 @@ def ingest(db, dataset: dict) -> list:
         if roads:
             src = sources.get(roads.get("source")) if roads.get("source") else None
             existing = db.execute(select(Road).where(Road.country_id == country.id)).scalars().first()
-            fields = {"country_id": country.id, **{k: roads.get(k) for k in NETWORK_FIELDS},
+            fields = {"country_id": country.id, **{k: roads.get(k) for k in ROAD_FIELDS},
                       "expressways_km": roads.get("expressways_km"),
                       "highways_note": roads.get("highways_note"),
                       "source_id": src.id if src else None}

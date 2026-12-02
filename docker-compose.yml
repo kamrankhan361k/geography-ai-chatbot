@@ -9,6 +9,9 @@ services:
       - .env
     volumes:
       - ./backend:/code
+      - ./scripts:/code/scripts
+      - ./data:/code/data
+      - ./knowledge_base:/code/knowledge_base
     depends_on:
       - db
 

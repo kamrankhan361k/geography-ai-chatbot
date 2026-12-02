@@ -1,11 +1,13 @@
 import logging
 import logging.config
+from pathlib import Path
 
 from app.core.config import get_settings
 
 
 def setup_logging() -> None:
     settings = get_settings()
+    Path("logs").mkdir(parents=True, exist_ok=True)
     logging.config.dictConfig(
         {
             "version": 1,
