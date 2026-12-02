@@ -4,3 +4,146 @@
 2026-12-01 20:35:51,064 | INFO | app.main | Application shutdown.
 2026-12-01 20:36:00,461 | INFO | app.main | Application startup complete.
 2026-12-01 20:38:06,552 | INFO | app.api.v1.chat | chat | session=default | intent=POPULATION | country=Pakistan
+2026-12-02 16:42:44,097 | INFO | app.main | Application startup complete.
+2026-12-02 16:43:59,716 | INFO | app.api.v1.chat | chat | session=default | intent=POPULATION | country=Pakistan
+2026-12-02 16:44:05,519 | INFO | app.api.v1.chat | chat | session=web-1796229792245-0sozqs | intent=POPULATION | country=Turkey
+2026-12-02 16:44:51,202 | INFO | app.main | Application shutdown.
+2026-12-02 16:45:36,573 | INFO | app.main | Application startup complete.
+2026-12-02 16:46:22,237 | INFO | app.api.v1.chat | chat | session=web-test-4 | intent=MOVIES | country=Pakistan
+2026-12-02 16:47:06,360 | INFO | app.main | Application shutdown.
+2026-12-02 16:47:14,056 | INFO | app.main | Application startup complete.
+2026-12-02 16:47:16,692 | INFO | app.api.v1.chat | chat | session=web-test-2 | intent=HISTORY | country=Pakistan
+2026-12-02 16:47:17,180 | INFO | app.api.v1.chat | chat | session=web-test-4 | intent=MOVIES | country=Pakistan
+2026-12-02 16:47:52,782 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:02,813 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:04,847 | INFO | app.api.v1.chat | chat | session=web-test-1 | intent=COUNTRY_OVERVIEW | country=Pakistan
+2026-12-02 16:48:05,047 | INFO | app.api.v1.chat | chat | session=web-test-3 | intent=COUNTRY_OVERVIEW | country=Pakistan
+2026-12-02 16:48:05,080 | INFO | app.api.v1.chat | chat | session=web-test-5 | intent=GDP | country=Pakistan
+2026-12-02 16:48:05,117 | INFO | app.api.v1.chat | chat | session=web-test-6 | intent=CURRENCY | country=Pakistan
+2026-12-02 16:48:42,548 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:42,608 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:44,280 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:44,683 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:44,692 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:44,739 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:44,997 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:45,009 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:45,081 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:45,362 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:45,370 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:45,413 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:45,678 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:45,686 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:45,752 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:45,998 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:46,006 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:46,061 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:46,262 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:46,271 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:46,335 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:46,559 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:46,576 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:46,639 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:47,001 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:47,011 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:47,058 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:47,254 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:47,265 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:47,366 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:47,664 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:47,678 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:47,734 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:48,017 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:48,024 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:48,061 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:48,299 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:48,305 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:48,352 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:48,618 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:48,628 | INFO | httpx | HTTP Request: POST http://testserver/api/chat "HTTP/1.1 404 Not Found"
+2026-12-02 16:48:48,675 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:48,930 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:49,042 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/economy "HTTP/1.1 200 OK"
+2026-12-02 16:48:49,050 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:49,301 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:49,349 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/currency "HTTP/1.1 200 OK"
+2026-12-02 16:48:49,355 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:49,669 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:49,872 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=export "HTTP/1.1 200 OK"
+2026-12-02 16:48:49,893 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=import "HTTP/1.1 200 OK"
+2026-12-02 16:48:49,902 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:50,179 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:50,205 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=sideways "HTTP/1.1 422 Unprocessable Entity"
+2026-12-02 16:48:50,212 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:50,491 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:50,550 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/independence "HTTP/1.1 200 OK"
+2026-12-02 16:48:50,557 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:50,808 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:50,850 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/history "HTTP/1.1 200 OK"
+2026-12-02 16:48:50,856 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:51,088 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:51,138 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food "HTTP/1.1 200 OK"
+2026-12-02 16:48:51,162 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food?limit=1 "HTTP/1.1 200 OK"
+2026-12-02 16:48:51,187 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food?category=dessert "HTTP/1.1 200 OK"
+2026-12-02 16:48:51,195 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:51,437 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:51,492 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/culture "HTTP/1.1 200 OK"
+2026-12-02 16:48:51,498 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:51,726 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:51,776 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/landmarks?unesco_only=true "HTTP/1.1 200 OK"
+2026-12-02 16:48:51,783 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:52,153 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:52,236 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/movies "HTTP/1.1 200 OK"
+2026-12-02 16:48:52,245 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:52,469 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:52,516 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/tv-shows "HTTP/1.1 200 OK"
+2026-12-02 16:48:52,523 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:52,767 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:52,819 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/film-industry "HTTP/1.1 200 OK"
+2026-12-02 16:48:52,824 | INFO | app.main | Application shutdown.
+2026-12-02 16:48:53,038 | INFO | app.main | Application startup complete.
+2026-12-02 16:48:53,090 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/movies "HTTP/1.1 200 OK"
+2026-12-02 16:48:53,103 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:17,430 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:17,545 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/economy "HTTP/1.1 200 OK"
+2026-12-02 16:50:17,552 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:17,830 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:17,885 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/currency "HTTP/1.1 200 OK"
+2026-12-02 16:50:17,894 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:18,114 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:18,171 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=export "HTTP/1.1 200 OK"
+2026-12-02 16:50:18,197 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=import "HTTP/1.1 200 OK"
+2026-12-02 16:50:18,204 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:18,590 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:18,662 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/trade?direction=sideways "HTTP/1.1 422 Unprocessable Entity"
+2026-12-02 16:50:18,668 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:18,945 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:18,993 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/independence "HTTP/1.1 200 OK"
+2026-12-02 16:50:18,998 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:19,319 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:19,381 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/history "HTTP/1.1 200 OK"
+2026-12-02 16:50:19,386 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:19,599 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:19,663 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food "HTTP/1.1 200 OK"
+2026-12-02 16:50:19,685 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food?limit=1 "HTTP/1.1 200 OK"
+2026-12-02 16:50:19,704 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/food?category=dessert "HTTP/1.1 200 OK"
+2026-12-02 16:50:19,714 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:19,966 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:20,021 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/culture "HTTP/1.1 200 OK"
+2026-12-02 16:50:20,030 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:20,301 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:20,329 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/landmarks?unesco_only=true "HTTP/1.1 200 OK"
+2026-12-02 16:50:20,336 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:20,615 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:20,686 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/movies "HTTP/1.1 200 OK"
+2026-12-02 16:50:20,692 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:20,877 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:20,913 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/tv-shows "HTTP/1.1 200 OK"
+2026-12-02 16:50:20,921 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:21,153 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:21,185 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/film-industry "HTTP/1.1 200 OK"
+2026-12-02 16:50:21,193 | INFO | app.main | Application shutdown.
+2026-12-02 16:50:21,384 | INFO | app.main | Application startup complete.
+2026-12-02 16:50:21,430 | INFO | httpx | HTTP Request: GET http://testserver/api/v1/countries/Pakistan/movies "HTTP/1.1 200 OK"
+2026-12-02 16:50:21,437 | INFO | app.main | Application shutdown.
+2026-12-02 16:54:00,326 | INFO | app.api.v1.chat | chat | session=frontend-check | intent=COUNTRY_OVERVIEW | country=Pakistan

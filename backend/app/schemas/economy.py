@@ -4,6 +4,8 @@ from app.schemas.country import SourceRef
 
 
 class EconomyOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     country: str
     year: int
     gdp_usd: float | None = None
@@ -23,6 +25,8 @@ class EconomyOut(BaseModel):
 
 
 class CurrencyOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     country: str
     name: str | None = None
     code: str | None = None

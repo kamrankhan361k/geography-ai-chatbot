@@ -26,11 +26,11 @@ def years_since(independence_year: int | None) -> int | None:
 class HistoryService:
     def __init__(self, db: Session):
         self.countries = CountryRepository(db)
-        self.history = HistoryRepository(db)
+        self.history_repository = HistoryRepository(db)
 
     def independence(self, identifier: str) -> IndependenceOut:
         country = self.countries.get_by_identifier(identifier)
-        indep = self.history.independence(country.id)
+        indep = self.history_repository.independence(country.id)
         if indep is None:
             return IndependenceOut(
                 country=country.name,
@@ -51,7 +51,7 @@ class HistoryService:
 
     def history(self, identifier: str) -> HistoryOut:
         country = self.countries.get_by_identifier(identifier)
-        indep = self.history.independence(country.id)
+        indep = self.history_repository.independence(country.id)
         return HistoryOut(
             country=country.name,
             independence=(
@@ -70,6 +70,6 @@ class HistoryService:
                 if indep
                 else None
             ),
-            periods=[HistoricalPeriodOut.model_validate(p) for p in self.history.periods(country.id)],
-            events=[HistoricalEventOut.model_validate(e) for e in self.history.events(country.id)],
+            periods=[HistoricalPeriodOut.model_validate(p) for p in self.history_repository.periods(country.id)],
+            events=[HistoricalEventOut.model_validate(e) for e in self.history_repository.events(country.id)],
         )

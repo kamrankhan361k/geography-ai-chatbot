@@ -14,19 +14,19 @@ from app.schemas.culture import (
 class CultureService:
     def __init__(self, db: Session):
         self.countries = CountryRepository(db)
-        self.culture = CultureRepository(db)
+        self.culture_repository = CultureRepository(db)
 
     def food(self, identifier: str, category: str | None = None, limit: int | None = None) -> list[FoodOut]:
         country = self.countries.get_by_identifier(identifier)
-        return [FoodOut.model_validate(f) for f in self.culture.foods(country.id, category, limit)]
+        return [FoodOut.model_validate(f) for f in self.culture_repository.foods(country.id, category, limit)]
 
     def festivals(self, identifier: str) -> list[FestivalOut]:
         country = self.countries.get_by_identifier(identifier)
-        return [FestivalOut.model_validate(f) for f in self.culture.festivals(country.id)]
+        return [FestivalOut.model_validate(f) for f in self.culture_repository.festivals(country.id)]
 
     def traditions(self, identifier: str) -> list[TraditionOut]:
         country = self.countries.get_by_identifier(identifier)
-        return [TraditionOut.model_validate(t) for t in self.culture.traditions(country.id)]
+        return [TraditionOut.model_validate(t) for t in self.culture_repository.traditions(country.id)]
 
     def landmarks(
         self, identifier: str, landmark_type: str | None = None, unesco_only: bool = False
@@ -34,7 +34,7 @@ class CultureService:
         country = self.countries.get_by_identifier(identifier)
         return [
             LandmarkOut.model_validate(l)
-            for l in self.culture.landmarks(country.id, landmark_type, unesco_only)
+            for l in self.culture_repository.landmarks(country.id, landmark_type, unesco_only)
         ]
 
     def culture(self, identifier: str) -> CultureOut:

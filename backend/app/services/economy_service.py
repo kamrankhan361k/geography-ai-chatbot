@@ -14,32 +14,28 @@ from app.schemas.economy import (
 class EconomyService:
     def __init__(self, db: Session):
         self.countries = CountryRepository(db)
-        self.economy = EconomyRepository(db)
+        self.economy_repository = EconomyRepository(db)
 
     def economy(self, identifier: str) -> EconomyOut:
         country = self.countries.get_by_identifier(identifier)
-        econ = self.economy.latest_economy(country.id)
+        econ = self.economy_repository.latest_economy(country.id)
         if econ is None:
             return EconomyOut(
                 country=country.name,
                 year=0,
                 notes="Reliable data for this field is not currently available in the knowledge base.",
             )
-        out = EconomyOut.model_validate(econ)
-        out.country = country.name
-        return out
+        return EconomyOut.model_validate({"country": country.name, **econ.__dict__})
 
     def currency(self, identifier: str) -> CurrencyOut:
         country = self.countries.get_by_identifier(identifier)
-        cur = self.economy.currency(country.id)
+        cur = self.economy_repository.currency(country.id)
         if cur is None:
             return CurrencyOut(
                 country=country.name,
                 notes="Reliable data for this field is not currently available in the knowledge base.",
             )
-        out = CurrencyOut.model_validate(cur)
-        out.country = country.name
-        return out
+        return CurrencyOut.model_validate({"country": country.name, **cur.__dict__})
 
     def trade(self, identifier: str, direction: str | None = None) -> TradeOut:
         if direction not in (None, "export", "import"):
@@ -50,6 +46,6 @@ class EconomyService:
         return TradeOut(
             country=country.name,
             direction=direction or "all",
-            items=[TradeItemOut.model_validate(i) for i in self.economy.trade_items(country.id, direction)],
-            partners=[TradePartnerOut.model_validate(p) for p in self.economy.trade_partners(country.id, direction)],
+            items=[TradeItemOut.model_validate(i) for i in self.economy_repository.trade_items(country.id, direction)],
+            partners=[TradePartnerOut.model_validate(p) for p in self.economy_repository.trade_partners(country.id, direction)],
         )
