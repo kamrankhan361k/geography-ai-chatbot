@@ -36,6 +36,12 @@ def test_food():
     assert a.country == "Pakistan"
 
 
+def test_culture():
+    a = analyzer.analyze("Tell me about the culture of Pakistan.")
+    assert a.intent == Intent.CULTURE
+    assert a.country == "Pakistan"
+
+
 def test_actors_and_people():
     assert analyzer.analyze("Who are famous Pakistani actors?").intent == Intent.ACTORS
     assert analyzer.analyze("famous people of India").intent == Intent.FAMOUS_PEOPLE

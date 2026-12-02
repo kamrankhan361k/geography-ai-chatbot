@@ -1,0 +1,172 @@
+{
+  "_note": "Small Phase 11 foundation example dataset. Country, province, and river records link to matching Phase 10 rows when available.",
+  "entities": [
+    {
+      "key": "pakistan",
+      "name": "Pakistan",
+      "entity_type": "country",
+      "description": "Country in South Asia.",
+      "latitude": 30.3753,
+      "longitude": 69.3451,
+      "metadata": {
+        "seed_scope": "Phase 11 geographic entity example"
+      },
+      "names": [
+        {
+          "name": "Islamic Republic of Pakistan",
+          "language_code": "en",
+          "name_type": "official",
+          "is_preferred": false
+        },
+        {
+          "name": "پاکستان",
+          "language_code": "ur",
+          "name_type": "local",
+          "is_preferred": true
+        }
+      ],
+      "external_identifiers": [
+        {
+          "authority": "iso_3166_1_alpha2",
+          "identifier": "PK"
+        },
+        {
+          "authority": "iso_3166_1_alpha3",
+          "identifier": "PAK"
+        }
+      ],
+      "legacy_links": [
+        {
+          "type": "country",
+          "iso_alpha2": "PK"
+        }
+      ]
+    },
+    {
+      "key": "khyber-pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "entity_type": "administrative_division",
+      "description": "Province in northwestern Pakistan.",
+      "latitude": 34.0,
+      "longitude": 71.5,
+      "metadata": {
+        "administrative_level": 1
+      },
+      "names": [
+        {
+          "name": "خیبر پختونخوا",
+          "language_code": "ur",
+          "name_type": "local",
+          "is_preferred": true
+        }
+      ],
+      "external_identifiers": [],
+      "legacy_links": [
+        {
+          "type": "administrative_division",
+          "name": "Khyber Pakhtunkhwa",
+          "country_iso_alpha2": "PK"
+        }
+      ]
+    },
+    {
+      "key": "k2",
+      "name": "K2",
+      "entity_type": "mountain",
+      "description": "Mountain in the Karakoram range on the Pakistan-China border.",
+      "latitude": null,
+      "longitude": null,
+      "metadata": {
+        "elevation_m": 8611,
+        "mountain_range": "Karakoram",
+        "is_highest": true
+      },
+      "names": [],
+      "external_identifiers": [],
+      "legacy_links": [
+        {
+          "type": "mountain",
+          "name": "K2",
+          "country_iso_alpha2": "PK"
+        },
+        {
+          "type": "mountain",
+          "name": "K2",
+          "country_iso_alpha2": "CN"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "key": "peshawar",
+      "name": "Peshawar",
+      "entity_type": "city",
+      "description": "City and capital of Khyber Pakhtunkhwa, Pakistan.",
+      "latitude": 34.0151,
+      "longitude": 71.5249,
+      "metadata": {
+        "seed_scope": "Phase 11 geographic entity example"
+      },
+      "names": [
+        {
+          "name": "پشاور",
+          "language_code": "ur",
+          "name_type": "local",
+          "is_preferred": true
+        }
+      ],
+      "external_identifiers": [],
+      "legacy_links": [],
+      "relationships": [
+        {
+          "target": "khyber-pakhtunkhwa",
+          "relationship_type": "located_in"
+        },
+        {
+          "target": "pakistan",
+          "relationship_type": "located_in"
+        }
+      ]
+    },
+    {
+      "key": "indus",
+      "name": "Indus",
+      "entity_type": "river",
+      "description": "Major river of South Asia that flows through Pakistan.",
+      "latitude": null,
+      "longitude": null,
+      "metadata": {
+        "length_km_approximate": 3180
+      },
+      "names": [
+        {
+          "name": "دریائے سندھ",
+          "language_code": "ur",
+          "name_type": "local",
+          "is_preferred": true
+        }
+      ],
+      "external_identifiers": [],
+      "legacy_links": [
+        {
+          "type": "river",
+          "name": "Indus",
+          "country_iso_alpha2": "PK"
+        }
+      ],
+      "relationships": [
+        {
+          "target": "pakistan",
+          "relationship_type": "flows_through"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "khyber-pakhtunkhwa",
+      "target": "pakistan",
+      "relationship_type": "part_of"
+    }
+  ]
+}

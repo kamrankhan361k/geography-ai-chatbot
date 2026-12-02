@@ -12,6 +12,13 @@ from app.models.current_events import CurrentEvent
 from app.models.people import Person
 from app.models.rag import DocumentChunk, KnowledgeDocument
 from app.models.movies import FilmIndustry, Movie, TvShow
+from app.models.geographic_entity import (
+    GeographicEntity,
+    GeographicEntityExternalIdentifier,
+    GeographicEntityLegacyLink,
+    GeographicEntityName,
+    GeographicEntityRelationship,
+)
 
 __all__ = [
     "AdministrativeRegion", "Airport", "Border", "City", "Climate", "Country",
@@ -20,4 +27,7 @@ __all__ = [
     "Landmark", "Language", "Movie", "Mountain", "Person", "Population", "Port",
     "Railway", "River", "Road", "Source", "TradeItem", "TradePartner", "Tradition",
     "TvShow", "University",
+    "GeographicEntity", "GeographicEntityExternalIdentifier",
+    "GeographicEntityLegacyLink", "GeographicEntityName",
+    "GeographicEntityRelationship",
 ]

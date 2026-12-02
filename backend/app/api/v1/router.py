@@ -11,6 +11,7 @@ from app.api.v1.chat import router as chat_router
 from app.api.v1.compare import router as compare_router
 from app.api.v1.current_events import router as current_events_router
 from app.api.v1.rag import router as rag_router
+from app.api.v1.geographic_entities import router as geographic_entities_router
 
 api_router = APIRouter()
 api_router.include_router(countries_router)
@@ -24,3 +25,4 @@ api_router.include_router(chat_router)
 api_router.include_router(compare_router)
 api_router.include_router(rag_router)
 api_router.include_router(current_events_router)
+api_router.include_router(geographic_entities_router)

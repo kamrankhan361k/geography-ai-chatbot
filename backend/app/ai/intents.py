@@ -52,6 +52,7 @@ INTENT_PATTERNS: list[tuple[Intent, str]] = [
     (Intent.CLIMATE, r"climate|temperature|rainfall|weather|snow|monsoon"),
     (Intent.HISTORY, r"history|independent|independence|founded|became (a )?(country|republic|nation)"),
     (Intent.FOOD, r"food|dish|cuisine|eat"),
+    (Intent.CULTURE, r"culture|cultural|tradition|festival|heritage"),
     (Intent.ACTORS, r"actor|actress"),
     (Intent.MOVIES, r"movie|film|cinema|tv show|series"),
     (Intent.UNIVERSITIES, r"universit|college|education|school"),

@@ -8,6 +8,15 @@ Hybrid architecture: structured SQL database + RAG + LLM + current-events layer.
 - `data/evaluation/benchmark_dataset.json`: 100 factual / 50 comparison / 50 geo-relationship / 50 historical / 50 culture / 50 current-info / 50 multi-turn, with edge cases (misspellings -> suggestions, no invention)
 - `docs/EVALUATION.md`: item schema + scoring plan for the evaluation runner
 
+## Phase 11.2 — Geographic Entity Foundation
+- Shared geographic entity registry with extensible string entity types, coordinates, descriptions, metadata, multilingual names, and validated external identifiers
+- Separate relationship and legacy-link tables reuse existing Phase 10 country, region, city, mountain, river, and lake records without replacing them
+- API: `/api/v1/geographic-entities/search`, `/{id}`, `/{id}/names`, `/{id}/identifiers`, and `/{id}/relationships`
+- Starter data links Pakistan, Khyber Pakhtunkhwa, Peshawar, K2, and Indus; ingestion also bridges existing Phase 10 geography rows: `data/processed/geographic_entities_seed.json`
+- Ingest with `docker compose exec -T backend python scripts/ingest/ingest_geographic_entities.py`
+- Migration `0007_geographic_entities` is additive. The existing SQLite database is not Alembic-stamped, so the migration was validated on a disposable database and not applied to the live database.
+- Design and API details: `docs/phase11/task11_2_geographic_entity_foundation.md`
+
 ## Phase 10 Status — Frontend (COMPLETE)
 - SPA (React + Vite, no extra deps): Home, Countries, Country Profile, Compare, Chatbot, Current Events, Statistics, About
 - Sections 32-35: hero search with live suggestions, popular countries, full profile page with quick-stats, comparison table with winners, chat UI with intent badges + source chips + data-year labels, events with dates/sources, sortable statistics table
