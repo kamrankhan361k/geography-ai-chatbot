@@ -60,6 +60,8 @@ class UniversityOut(BaseModel):
 
 
 class InternetOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
     country: str
     year: int | None = None
     internet_penetration_pct: float | None = None

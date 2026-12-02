@@ -54,6 +54,4 @@ class InfrastructureService:
                 country=country.name,
                 note="Reliable data for this field is not currently available in the knowledge base.",
             )
-        out = InternetOut.model_validate(stat)
-        out.country = country.name
-        return out
+        return InternetOut.model_validate({"country": country.name, **stat.__dict__})

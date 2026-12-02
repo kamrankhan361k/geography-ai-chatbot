@@ -18,7 +18,8 @@ class CurrentEventsRepository:
             select(CurrentEvent)
             .where(CurrentEvent.country_id == country_id)
             .order_by(CurrentEvent.event_date.desc())
+            .limit(limit)
         )
         if category:
             stmt = stmt.where(CurrentEvent.category == category)
-        return list(self.db.execute(stmt).limit(limit).scalars().all())
+        return list(self.db.execute(stmt).scalars().all())
